@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buy &amp; Sell Second-Hand Near You | The MagicGuru UK</title>
+<meta name="claude:search" content="A calm, premium landing page for The MagicGuru, a UK second-hand marketplace for buying and selling locally, in the spirit of Gumtree, OLX or dubizzle. Visitors search by item and location, browse categories and fresh listings, save favourites and read the FAQ. White pages, a large home photo, black and orange accents.">
+<meta name="description" content="Buy and sell second-hand phones, furniture, cars, bikes and more with people near you across the UK. Free to post, simple to sell on The MagicGuru.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The MagicGuru">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Buy &amp; Sell Second-Hand Near You | The MagicGuru UK">
+<meta property="og:description" content="Buy and sell second-hand phones, furniture, cars, bikes and more with people near you across the UK. Free to post, simple to sell on The MagicGuru.">
+<meta property="og:image" content="img/hero-wide.jpg">
+<meta property="og:image:alt" content="A bright, freshly furnished living room">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Buy &amp; Sell Second-Hand Near You | The MagicGuru UK">
+<meta name="twitter:description" content="Buy and sell second-hand phones, furniture, cars, bikes and more with people near you across the UK. Free to post, simple to sell on The MagicGuru.">
+<meta name="twitter:image" content="img/hero-wide.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is it free to post an ad?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Posting an ad on The MagicGuru is free."}}, {"@type": "Question", "name": "How do I contact a seller?", "acceptedAnswer": {"@type": "Answer", "text": "Open the listing and message the seller in the app, or call them if they have shared a phone number."}}, {"@type": "Question", "name": "How do I stay safe when buying second-hand?", "acceptedAnswer": {"@type": "Answer", "text": "Meet in a public place, check the item before you pay, and use a secure payment method."}}, {"@type": "Question", "name": "Are listings checked?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every listing comes from a signed-in account, and our team reviews each one before it goes live."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#141518;--ink2:#464b53;--mute:#6b7078;--line:#e8e4df;--stone:#f6f4f1;--or:#fb751a;--ort:#c2560a;--ok:#0b5c49}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:200px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+h1,.hl,h2,h3{margin:0;font-weight:600;letter-spacing:-.03em;line-height:1.08}
+h2{font-size:clamp(26px,3vw,36px)}
+.sub{margin:8px 0 0;color:var(--mute);font-size:16px}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border:0;border-radius:999px;background:var(--ink);color:#fff;font-weight:600;cursor:pointer;transition:background .2s}
+.btn:hover{background:#2b2e33}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid #cfcac4}
+.btn.ghost:hover{border-color:var(--ink)}
+.arrow{font-weight:600;color:var(--ink);display:inline-flex;align-items:center;gap:6px;min-height:44px;border-bottom:0}
+.arrow:hover{color:var(--ort)}
+.ic{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
+.top.scrolled{border-bottom-color:var(--line)}
+.bar{display:flex;align-items:center;gap:28px;height:76px}
+.logo img{height:36px;width:auto}
+.nav{display:flex;gap:4px}
+.nav a{padding:10px 12px;border-radius:999px;font-size:15px;font-weight:500;color:var(--ink2)}
+.nav a:hover{background:var(--stone);color:var(--ink)}
+.right{margin-left:auto;display:flex;align-items:center;gap:6px}
+.loc{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border:0;border-radius:999px;background:none;font-size:15px;font-weight:500;cursor:pointer}
+.loc:hover,.right .link:hover{background:var(--stone)}
+.right .link{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:0;border-radius:999px;background:none;font-size:15px;font-weight:500;cursor:pointer;position:relative}
+.count{min-width:18px;height:18px;padding:0 5px;border-radius:999px;background:var(--or);color:var(--ink);font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
+.count:empty{display:none}
+.rail{border-top:1px solid var(--line)}
+.rail .in{display:flex;gap:30px;overflow-x:auto;scrollbar-width:none}
+.rail a{flex:none;display:flex;align-items:center;gap:8px;min-height:52px;border:0;background:none;color:var(--mute);font-size:14px;font-weight:500;cursor:pointer;border-bottom:2px solid transparent;padding:0}
+.rail a:hover{color:var(--ink)}
+.rail a[aria-current=true]{color:var(--ink);border-bottom-color:var(--ink)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:64px;align-items:center;padding-top:56px;padding-bottom:72px}
+.hero-copy{display:flex;flex-direction:column;gap:26px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:var(--mute)}
+.kicker svg{fill:var(--or)}
+h1,.hl{font-size:clamp(42px,5.4vw,72px);letter-spacing:-.045em;line-height:1.0}
+.lead{margin:0;max-width:470px;font-size:clamp(17px,1.4vw,19px);color:var(--ink2)}
+.search{display:flex;align-items:center;max-width:600px;background:#fff;border:1px solid #ddd8d2;border-radius:999px;padding:6px 6px 6px 8px;box-shadow:0 10px 30px rgba(20,21,24,.07);transition:box-shadow .2s,border-color .2s}
+.search:focus-within{border-color:var(--ink);box-shadow:0 12px 34px rgba(20,21,24,.1)}
+.search label{display:flex;flex-direction:column;justify-content:center;padding:6px 18px;flex:1.5 1 0;min-height:56px;border-radius:999px;cursor:text}
+.search label+label{flex:1 1 0;border-left:1px solid var(--line);border-radius:0}
+.search small{font-size:12px;font-weight:600;color:var(--ink)}
+.search input{border:0;outline:0;background:transparent;font-size:16px;padding:0;color:var(--ink)}
+.search input::placeholder{color:#8d9198}
+.search .go{flex:none;width:56px;height:56px;border-radius:999px;border:0;background:var(--or);color:var(--ink);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:transform .2s}
+.search .go:hover{transform:scale(1.05)}
+.popular{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mute)}
+.popular a{border:0;background:none;padding:0;min-height:32px;color:var(--ink2);font-size:14px;text-decoration:underline;text-decoration-color:#cfcac4;text-underline-offset:4px;cursor:pointer}
+.popular a:hover{text-decoration-color:var(--ink);color:var(--ink)}
+.sellnote{font-size:15px;color:var(--ink2);padding-top:6px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.sellnote button{border:0;background:none;padding:0;font-weight:600;color:var(--ort);cursor:pointer;min-height:40px}
+.hero-pic{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:5/6;background:var(--stone)}
+.hero-pic img{width:100%;height:100%;object-fit:cover}
+
+/* listings */
+.sec{padding-top:88px}
+.head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 24px;margin-bottom:28px}
+.tabs{display:flex;gap:22px}
+.tabs button{border:0;background:none;padding:0;min-height:40px;font-size:15px;font-weight:500;color:var(--mute);border-bottom:2px solid transparent;cursor:pointer}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--ink)}
+.status{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:-12px 0 22px;font-size:15px;color:var(--ink2)}
+.status:empty{display:none}
+.status button{border:0;background:none;padding:0;font-weight:600;color:var(--ort);cursor:pointer;min-height:40px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 24px}
+.ad{display:flex;flex-direction:column;gap:12px;animation:in .4s ease both}
+@keyframes in{from{opacity:0;transform:translateY(6px)}}
+.ph{position:relative;border-radius:16px;overflow:hidden;background:var(--stone);aspect-ratio:4/3}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.ad:hover .ph img{transform:scale(1.03)}
+.tag{position:absolute;top:12px;left:12px;background:#fff;color:var(--ink);font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px}
+.heart{position:absolute;top:8px;right:8px;width:44px;height:44px;border:0;border-radius:999px;background:transparent;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.heart span{width:34px;height:34px;border-radius:999px;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center}
+.heart svg{fill:none;stroke:var(--ink);stroke-width:1.8;stroke-linejoin:round}
+.heart[aria-pressed=true] svg{fill:var(--or);stroke:var(--ort)}
+.ad h3{font-size:15px;font-weight:500;letter-spacing:0;line-height:1.4}
+.ad .row{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.price{font-size:17px;font-weight:700}
+.price small{font-size:13px;font-weight:500;color:var(--mute)}
+.meta{font-size:13px;color:var(--mute)}
+.ok{font-size:12px;font-weight:600;color:var(--ok)}
+.empty{grid-column:1/-1;text-align:center;padding:56px 20px;border:1px dashed #d8d2cb;border-radius:20px;display:flex;flex-direction:column;align-items:center;gap:12px;color:var(--ink2)}
+.center{display:flex;justify-content:center;margin-top:44px}
+.note{text-align:center;font-size:13px;color:var(--mute);margin:16px 0 0}
+
+/* collections */
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.col{display:flex;flex-direction:column;gap:18px}
+.col .pic{border-radius:22px;overflow:hidden;aspect-ratio:7/5;background:var(--stone)}
+.col .pic img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.col:hover .pic img{transform:scale(1.03)}
+.col h3{font-size:24px}
+.col p{margin:6px 0 0;color:var(--ink2);max-width:460px}
+
+/* sell */
+.sell{background:var(--stone);margin-top:96px}
+.sell .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center;padding-top:96px;padding-bottom:96px}
+.sell .pic{border-radius:24px;overflow:hidden;aspect-ratio:1;background:#ebe7e2}
+.sell .pic img{width:100%;height:100%;object-fit:cover}
+.sell h2{font-size:clamp(30px,3.6vw,46px);max-width:520px}
+.steps{list-style:none;margin:28px 0 32px;padding:0;display:flex;flex-direction:column}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:18px 0;border-top:1px solid #e2ddd7}
+.steps li:last-child{border-bottom:1px solid #e2ddd7}
+.steps b.n{width:32px;height:32px;border-radius:999px;border:1px solid var(--ink);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600}
+.steps strong{display:block;font-weight:600}
+.steps span{color:var(--ink2);font-size:15px}
+.ticks{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-size:14px;color:var(--ink2)}
+.ticks span{display:inline-flex;align-items:center;gap:6px}
+
+/* trust */
+.trust{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.trust div{padding:32px 28px 32px 0;display:flex;flex-direction:column;gap:10px}
+.trust div+div{padding-left:28px;border-left:1px solid var(--line)}
+.trust h3{font-size:17px;letter-spacing:-.01em}
+.trust p{margin:0;font-size:15px;color:var(--ink2)}
+
+/* services */
+.svc{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;padding:36px 40px;border-radius:24px;background:#141518;color:#fff}
+.svc p{margin:6px 0 0;color:#c4c7cc;max-width:520px}
+.svc form{display:flex;flex-wrap:wrap;gap:10px}
+.svc input{height:50px;min-width:240px;padding:0 18px;border:1px solid #3a3d43;border-radius:999px;background:#1f2125;color:#fff;font-size:16px}
+.svc input::placeholder{color:#9a9ea5}
+.svc .btn{background:var(--or);color:var(--ink)}
+.svc .msg{flex-basis:100%;margin:0;font-size:14px;color:#ffd2b0}
+.svc .msg:empty{display:none}
+
+/* seo + faq */
+.seo{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.seo nav{display:flex;flex-direction:column;gap:8px}
+.seo b,.seo .seoh{letter-spacing:0;line-height:1.4;font-size:15px;font-weight:600;margin-bottom:4px}
+.seo a{font-size:15px;color:var(--ink2)}
+.seo a:hover{color:var(--ink);text-decoration:underline}
+.faq{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:64px;padding-bottom:104px}
+.faq p{color:var(--ink2);margin:14px 0 0;max-width:460px}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;font-size:17px;font-weight:500;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;font-weight:400;color:var(--mute);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 22px!important;max-width:560px}
+
+footer{background:var(--ink);color:#fff}
+.foot{display:grid;grid-template-columns:1.4fr repeat(4,minmax(0,1fr));gap:32px;padding-top:72px;padding-bottom:40px}
+.foot p{margin:16px 0 0;color:#a9adb3;font-size:14px;max-width:280px}
+.foot nav{display:flex;flex-direction:column;gap:10px}
+.foot nav b{font-size:14px;font-weight:600;margin-bottom:4px}
+.foot nav a{font-size:14px;color:#a9adb3}.foot nav a:hover{color:#fff}
+.legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:22px;padding-bottom:30px;border-top:1px solid #2b2d31;font-size:13px;color:#8d9198}
+#toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,16px);background:var(--ink);color:#fff;padding:13px 20px;border-radius:999px;font-size:15px;font-weight:500;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:50;max-width:calc(100vw - 32px)}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* hero options */
+[hidden]{display:none!important}
+.sb{display:flex;flex-direction:column;gap:18px;width:100%}
+.hv-a{padding:72px 0 80px;overflow:hidden}
+.a-top{display:flex;flex-direction:column;align-items:center;text-align:center;gap:22px}
+.a-top h1,.a-top .hl{font-size:clamp(44px,6vw,82px);max-width:900px}
+.a-top .lead{max-width:520px}
+.a-top .slot{width:100%;max-width:720px;margin-top:8px}
+.a-top .search{max-width:none;text-align:left}
+.a-top .popular{justify-content:center}
+.strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;max-width:1440px;margin:64px auto 0;padding:0 24px}
+.st{display:flex;flex-direction:column;gap:12px}
+.st .im{display:block;border-radius:22px;overflow:hidden;aspect-ratio:3/4;background:var(--stone)}
+.st img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.st:hover img{transform:scale(1.04)}
+.st:nth-child(even){margin-top:48px}
+.st b{display:flex;justify-content:space-between;font-size:16px;font-weight:600}
+.st b span{color:var(--mute);transition:transform .2s}
+.st:hover b span{transform:translateX(4px);color:var(--ink)}
+.hv-b{padding-bottom:40px}
+.b-pic{height:min(56vh,520px);min-height:400px;overflow:hidden;background:var(--stone)}
+.b-pic img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.b-wrap{position:relative;margin-top:-180px}
+.b-card{background:#fff;border-radius:28px;padding:36px 40px;max-width:660px;box-shadow:0 28px 70px rgba(20,21,24,.14);display:flex;flex-direction:column;gap:20px}
+.b-card h1,.b-card .hl{font-size:clamp(40px,4.6vw,62px)}
+.b-card .search{box-shadow:none}
+.hv-c{padding-top:72px;padding-bottom:64px;display:flex;flex-direction:column;gap:30px}
+.c-h1{font-size:clamp(52px,9.4vw,128px);letter-spacing:-.06em;line-height:.94}
+.c-row{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:48px;align-items:start}
+.c-row .lead{padding-top:8px}
+.c-row .search{max-width:none}
+body[data-hero=c] .rail{display:none}
+.switch{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:40;display:flex;align-items:center;gap:4px;padding:6px;border-radius:999px;background:var(--ink);color:#fff;box-shadow:0 14px 34px rgba(0,0,0,.28);max-width:calc(100vw - 24px);overflow-x:auto;scrollbar-width:none}
+.switch>span{font-size:13px;color:#a9adb3;padding:0 8px 0 12px;white-space:nowrap}
+.switch button{border:0;border-radius:999px;background:transparent;color:#fff;min-height:40px;padding:0 14px;font-size:14px;font-weight:600;white-space:nowrap;cursor:pointer}
+.switch button:hover{background:#2b2e33}
+.switch button[aria-pressed=true]{background:var(--or);color:var(--ink)}
+#toast{bottom:88px}
+@media(max-width:820px){
+ .hv-a{padding:36px 0 48px}.strip{display:flex;overflow-x:auto;gap:12px;padding:0 20px;margin-top:36px;scroll-snap-type:x mandatory;scrollbar-width:none}.st{flex:0 0 44%;margin-top:0!important;scroll-snap-align:start}
+ .b-pic{height:300px;min-height:0}.b-wrap{margin-top:-70px}.b-card{padding:24px;border-radius:22px}
+ .hv-c{padding-top:36px;gap:22px}.c-row{grid-template-columns:1fr;gap:18px}
+ .switch>span{display:none}.switch button{padding:0 10px;font-size:13px}
+}
+@media(max-width:1080px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.nav{display:none}.trust{grid-template-columns:repeat(2,minmax(0,1fr))}.trust div:nth-child(3){padding-left:0;border-left:0;border-top:1px solid var(--line)}.trust div:nth-child(4){border-top:1px solid var(--line)}.foot{grid-template-columns:repeat(2,minmax(0,1fr))}.foot>div:first-child{grid-column:1/-1}}
+@media(max-width:820px){
+ .wrap{padding:0 20px}.bar{height:64px;gap:12px}.right .btn{min-height:40px;padding:0 16px;font-size:14px}.go-t{display:inline!important;margin-left:8px;font-weight:600}.logo img{height:30px}.right .hide{display:none}
+ .hero{grid-template-columns:1fr;gap:32px;padding-top:28px;padding-bottom:48px}.hero-pic{aspect-ratio:4/3;border-radius:22px}
+ .search{flex-wrap:wrap;border-radius:24px;padding:8px}.search label{flex:1 1 100%;min-height:52px}.search label+label{border-left:0;border-top:1px solid var(--line)}.search .go{width:100%;border-radius:16px;height:52px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}.cols2,.sell .in,.faq,.seo{grid-template-columns:1fr}.seo{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sec{padding-top:64px}.sell{margin-top:72px}.sell .in{gap:36px;padding-top:56px;padding-bottom:56px}.sell .pic{aspect-ratio:4/3}
+ .trust{grid-template-columns:1fr}.trust div,.trust div+div{padding:22px 0;border-left:0}.trust div+div{border-top:1px solid var(--line)}
+ .svc{padding:28px 24px}.svc input{min-width:0;flex:1 1 200px}.faq{gap:24px;padding-bottom:72px}
+}
+/* Option A */
+.gtag{position:relative;display:inline-flex}
+.gtag .glow{position:absolute;left:8%;right:8%;top:-6px;bottom:-6px;border-radius:999px;background:linear-gradient(90deg,rgba(251,117,26,.22),rgba(255,178,125,.2),rgba(251,117,26,.14));filter:blur(18px)}
+.gtag .glass{position:relative;display:inline-flex;align-items:center;gap:8px;padding:9px 18px 9px 13px;border-radius:999px;background:linear-gradient(135deg,rgba(255,255,255,.78),rgba(255,255,255,.42));-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);border:1px solid rgba(255,255,255,.9);box-shadow:0 3px 10px rgba(184,77,7,.06),inset 0 1px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(251,117,26,.08);font-size:14px;font-weight:600;color:#ff7617}
+.gtag svg{fill:#fb751a}
+.a-top .lead{white-space:nowrap;max-width:none}
+.bento-wrap{max-width:1240px;margin:56px auto 0;padding:0 32px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:12px;text-align:left}
+.bento{display:flex;flex-direction:column;gap:12px}
+.brow{display:grid;gap:12px}.brow.r1{grid-template-columns:1.4fr 1.2fr 1.4fr 1fr}.brow.r2{grid-template-columns:1fr 1.4fr 1.4fr 1.2fr}
+.bt{position:relative;display:block;min-height:150px;padding:20px 22px;border-radius:28px;background:#f3f1ef;overflow:hidden;transition:background .25s}
+.bt:hover{background:#ebe8e4}
+.bt b{position:relative;z-index:1;display:block;max-width:62%;font-size:18px;font-weight:500;line-height:1.25}
+.bt>img,.bt .house{position:absolute;display:block;filter:drop-shadow(0 10px 14px rgba(20,21,24,.18));transform:rotate(var(--r,0deg));transition:transform .35s}
+.bt:hover>img,.bt:hover .house{transform:rotate(var(--r,0deg)) translateY(-3px) scale(1.04)}
+.bt .house img{width:100%;height:100%;object-fit:cover;border-radius:6px;clip-path:polygon(50% 0,100% 40%,100% 100%,0 100%,0 40%)}
+.t-car>img{right:-26px;bottom:6px;width:196px}
+.t-prop .house{right:18px;bottom:-4px;width:112px;height:108px}
+.t-home>img{right:-12px;bottom:8px;width:172px}
+.t-mob>img{right:22px;bottom:-22px;height:124px;--r:12deg}
+.t-elec>img{right:-18px;bottom:-22px;width:116px;--r:-12deg}
+.t-bike>img{right:-6px;bottom:-30px;height:150px}
+.t-jobs>img{right:6px;bottom:-40px;height:150px}
+.bt.all{background:var(--ink);color:#fff}.bt.all b{max-width:none}.bt.all:hover{background:#2b2e33}
+.bt.all small{position:relative;display:block;margin-top:4px;font-size:13px;color:#a9adb3}
+.bt.all i{position:absolute;right:18px;bottom:18px;width:44px;height:44px;border-radius:999px;background:var(--or);color:var(--ink);display:flex;align-items:center;justify-content:center}
+.bt.all i svg{stroke-width:2.2}
+.sellp{display:flex;flex-direction:column;justify-content:space-between;gap:18px;padding:24px;border-radius:28px;background:#f3f1ef}
+.sellp h2{font-size:22px;letter-spacing:-.02em}.sellp small{display:block;margin-top:2px;font-size:13px;color:var(--mute)}
+.steps3{display:flex;justify-content:space-between;padding:0 4px}
+.steps3 span{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:13px;font-weight:500}
+.steps3 i{width:64px;height:64px;border-radius:20px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(20,21,24,.06);color:var(--ort)}
+.sellp .btn{width:100%}
+.ad{padding:8px 8px 16px;border:1px solid var(--line);border-radius:20px;background:#fff;box-shadow:0 1px 3px rgba(20,21,24,.05)}
+.ad>div:last-child{padding:0 8px}
+.svp2{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:64px;align-items:start;padding:56px;border-radius:32px;background:var(--stone)}
+.svl{display:flex;flex-direction:column;gap:18px}
+.svl .kick{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:var(--mute)}.svl .kick svg{fill:var(--or)}
+.svl h2{font-size:clamp(28px,3vw,36px)}.svl p{margin:0;color:var(--ink2);max-width:420px}
+.svl .msg{font-size:14px;font-weight:600;color:var(--ok)}.svl .msg:empty{display:none}
+.pill{display:flex;align-items:center;gap:6px;margin-top:6px;padding:6px 6px 6px 8px;background:#fff;border:1px solid #ddd8d2;border-radius:999px;box-shadow:0 10px 30px rgba(20,21,24,.07);max-width:460px}
+.pill label{flex:1;display:flex;flex-direction:column;justify-content:center;padding:4px 16px;min-height:48px}
+.pill small{font-size:12px;font-weight:600}.pill input{border:0;outline:0;background:transparent;font-size:15px;padding:0}
+.fine{font-size:13px;color:var(--mute)}
+.svg4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid #e2ddd7}
+.sv{display:flex;flex-direction:column;gap:10px;padding:28px 28px 28px 0}
+.sv:nth-child(even){padding:28px 0 28px 28px;border-left:1px solid #e2ddd7}
+.sv:nth-child(-n+2){border-bottom:1px solid #e2ddd7}
+.sv h3{display:flex;justify-content:space-between;font-size:17px;letter-spacing:0}.sv h3 span{color:var(--mute);font-weight:500}
+.sv p{margin:0;font-size:15px;color:var(--ink2)}
+@media(max-width:820px){
+ .a-top .lead{white-space:normal}
+ .bento-wrap{grid-template-columns:1fr;padding:0 20px;margin-top:32px;gap:10px}
+ .bento{gap:10px}.brow.r1,.brow.r2{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .bt{min-height:120px;padding:14px 16px;border-radius:22px}.bt b{font-size:15px;max-width:64%}.dsk{display:none}
+ .t-car>img{right:-24px;bottom:6px;width:142px}.t-prop .house{right:14px;width:80px;height:76px}
+ .t-home>img{right:-12px;bottom:6px;width:122px}.t-mob>img{right:20px;bottom:-20px;height:94px}
+ .t-elec>img{right:-14px;bottom:-18px;width:92px}.t-bike>img{bottom:-26px;height:116px}.t-jobs>img{right:6px;bottom:-32px;height:116px}
+ .bt.all small{font-size:12px}.bt.all i{right:14px;bottom:14px;width:38px;height:38px}
+ .sellp{padding:20px;border-radius:22px}.steps3 i{width:54px;height:54px;border-radius:16px}
+ .svp2{grid-template-columns:1fr;gap:28px;padding:28px 20px;border-radius:24px}
+ .svg4{grid-template-columns:1fr}.sv,.sv:nth-child(even){padding:20px 0;border-left:0;border-bottom:1px solid #e2ddd7}.sv:last-child{border-bottom:0}
+}
+/* docking search: once the hero search slides under the header, a compact search rises into the header and the menu links fold away */
+.bar .nav{white-space:nowrap;flex:none}
+.right .link,.loc{white-space:nowrap}
+.hslot{flex:1 1 0;min-width:0;display:flex;justify-content:center;pointer-events:none}
+.right{flex:none}
+.hslot .ss label.w{display:none}
+.hslot .ss label{padding:0 18px}
+.hslot .ss label::before{content:"";flex:none;width:16px;height:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236b7078' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") no-repeat center/contain}
+.hslot.on{pointer-events:auto}
+.hslot .ss{width:100%;max-width:640px;opacity:0;visibility:hidden;transform:translateY(14px) scale(1.04);transform-origin:50% 0;
+ transition:opacity .2s ease,transform .35s cubic-bezier(.22,1,.36,1),visibility 0s linear .35s}
+.hslot.on .ss{opacity:1;visibility:visible;transform:none;
+ transition:opacity .3s ease .06s,transform .55s cubic-bezier(.22,1,.36,1) .02s,visibility 0s}
+.ss{display:flex;align-items:center;height:48px;margin:0;background:#fff;border:1px solid #e2ddd7;border-radius:999px;padding:0 4px 0 4px;box-shadow:0 1px 2px rgba(20,21,24,.04),0 6px 16px rgba(20,21,24,.06);transition:border-color .2s,box-shadow .2s}
+.hslot.on .ss:hover{border-color:#cfc8c0}
+.ss:focus-within{border-color:var(--ink);box-shadow:0 1px 2px rgba(20,21,24,.04),0 8px 20px rgba(20,21,24,.08)}
+.ss label{flex:1.6 1 0;display:flex;align-items:center;gap:8px;height:40px;padding:0 16px;cursor:text;min-width:0}
+.ss label.w{flex:1 1 0;border-left:1px solid var(--line)}
+.ss label.w::before{content:"";flex:none;width:15px;height:15px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236b7078' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z'/%3E%3Ccircle cx='12' cy='9.5' r='2.5'/%3E%3C/svg%3E") no-repeat center/contain}
+.ss small{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ss input{flex:1;min-width:0;border:0;outline:0;background:transparent;font-size:14.5px;padding:0;color:var(--ink)}
+.ss input::placeholder{color:#8b8f96}
+.ss button{flex:none;width:38px;height:38px;border:0;border-radius:999px;background:var(--or);color:var(--ink);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:transform .15s}
+.ss button:hover{transform:scale(1.06)}
+@media(max-width:1180px){
+ .hslot{position:absolute;left:0;right:0;top:100%;padding:8px 16px 10px;background:rgba(255,255,255,.97);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line);
+  opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .22s ease,transform .35s cubic-bezier(.22,1,.36,1),visibility 0s linear .35s}
+ .hslot.on{opacity:1;visibility:visible;transform:none;transition:opacity .25s ease,transform .4s cubic-bezier(.22,1,.36,1),visibility 0s}
+ .hslot .ss,.hslot.on .ss{max-width:none;opacity:1;visibility:visible;transform:none;transition:border-color .2s,box-shadow .2s;height:44px}
+ .ss label.w{display:none}.ss label{padding:0 14px}
+}
+@media(min-width:821px) and (max-width:1180px){.hslot .ss,.hslot.on .ss{max-width:760px}}
+@media(prefers-reduced-motion:reduce){.hslot,.hslot .ss,.hslot.on,.hslot.on .ss{transition:none!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* selling: full-width peach band with a vertical stepper (matches canvas) */
+.sell2{margin-top:96px;background:linear-gradient(180deg,#fff4ec 0%,#fffaf6 100%)}
+.sell2 .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center;padding-top:96px;padding-bottom:96px}
+.sell2 h2{font-size:clamp(32px,3.8vw,48px);line-height:1.06;letter-spacing:-.03em;max-width:520px}
+.sell2 .btn{margin-top:32px;min-height:54px;padding:0 28px;background:var(--or);color:var(--ink)}
+.sell2 .ticks{margin-top:16px}
+.vsteps{list-style:none;margin:0;padding:0}
+.vsteps li{position:relative;display:grid;grid-template-columns:48px minmax(0,1fr);gap:22px;padding-bottom:36px}
+.vsteps li:last-child{padding-bottom:0}
+.vsteps li:not(:last-child)::after{content:"";position:absolute;left:23px;top:56px;bottom:8px;border-left:2px dashed #efc29f}
+.vsteps .n{width:48px;height:48px;border-radius:999px;background:#fff;box-shadow:0 0 0 1px #f1d9c6,0 6px 14px rgba(194,86,10,.10);display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:700;color:#c2560a}
+.vsteps h3{font-size:20px;letter-spacing:-.015em;padding-top:4px}
+.vsteps p{margin:6px 0 0;font-size:15px;line-height:1.55;color:var(--ink2)}
+/* trust: centred, borderless, round icon badges */
+.trustsec{text-align:center}
+.trustsec h2{margin:0}
+.trust2{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px;margin-top:48px}
+.trust2>div{display:flex;flex-direction:column;align-items:center;gap:12px;padding:0 8px}
+.trust2 .badge{width:64px;height:64px;border-radius:999px;background:var(--stone);display:flex;align-items:center;justify-content:center}
+.trust2 h3{margin-top:6px;font-size:17px}
+.trust2 p{margin:0;max-width:240px;font-size:15px;line-height:1.5;color:var(--ink2)}
+@media(max-width:1080px){.trust2{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 24px}}
+@media(max-width:820px){
+ .sell2{margin-top:72px}.sell2 .in{grid-template-columns:1fr;gap:40px;padding-top:56px;padding-bottom:56px}
+ .sell2 .btn{margin-top:24px}
+ .vsteps li{grid-template-columns:44px minmax(0,1fr);gap:16px;padding-bottom:28px}
+ .vsteps li:not(:last-child)::after{left:21px;top:52px}
+ .vsteps .n{width:44px;height:44px;font-size:16px}.vsteps h3{font-size:18px}
+ .trust2{gap:32px 16px;margin-top:32px}.trust2 .badge{width:56px;height:56px}
+}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+ <div class="wrap bar">
+  <a class="logo" href="/" aria-label="The MagicGuru home"><img src="img/logo.png" alt="The MagicGuru" width="179" height="36"></a>
+  <nav class="nav" aria-label="Main">
+   <a href="#fresh">Buy</a><a href="#sell">Sell</a><a href="#services">Services</a>
+  </nav>
+  <div class="hslot" id="hslot" aria-hidden="true"><form class="ss" id="search2" role="search"><label for="q2"><small>What</small><input id="q2" type="search" placeholder="Search for anything" autocomplete="off" tabindex="-1"></label><label for="where2" class="w"><small>Where</small><input id="where2" type="text" placeholder="Town or postcode" tabindex="-1"></label><button type="submit" aria-label="Search" tabindex="-1"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" style="stroke-width:2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button></form></div>
+  <div class="right">
+   <button class="loc hide" type="button" id="locBtn"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span id="locName">London</span></button>
+   <button class="link" type="button" id="savedBtn" aria-label="Saved ads"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg><span class="hide">Saved</span><span class="count" id="savedCount"></span></button>
+   <button class="link hide" type="button" data-soon="Log in">Log in</button>
+   <button class="btn" type="button" data-post>Post an ad</button>
+  </div>
+ </div>
+ <nav class="rail" aria-label="Categories"><div class="wrap in" id="rail"><a href="/category/cars" data-cat="Cars"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16v-3l2-5h14l2 5v3H3zM3 13h18M7 16v3M17 16v3"/></svg>Cars</a><a href="/category/property" data-cat="Property"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg>Property</a><a href="/category/mobiles" data-cat="Mobiles"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zM11 18h2"/></svg>Mobiles</a><a href="/category/electronics" data-cat="Electronics"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v12H3zM8 20h8M12 16v4"/></svg>Electronics</a><a href="/category/home-and-furniture" data-cat="Home &amp; furniture"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3M3 11h18v6H3zM5 17v2M19 17v2"/></svg>Home &amp; furniture</a><a href="/category/bikes" data-cat="Bikes"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 17.5a3.5 3.5 0 1 0 0-.01M18.5 17.5a3.5 3.5 0 1 0 0-.01M5.5 17.5L9 9h6l3.5 8.5M9 9l3 8.5 3-8.5M8 6h3"/></svg>Bikes</a><a href="/category/jobs" data-cat="Jobs"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18v12H3zM9 8V5h6v3M3 13h18"/></svg>Jobs</a><a href="/category/fashion" data-cat="Fashion"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3L3 6l2 4 3-1v12h8V9l3 1 2-4-5-3a4 4 0 0 1-8 0z"/></svg>Fashion</a><a href="/category/pets" data-cat="Pets"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 13c-3 0-5 3-5 5s2 2 5 2 5 0 5-2-2-5-5-5zM6 9.5a1.5 1.5 0 1 0 0 .01M18 9.5a1.5 1.5 0 1 0 0 .01M9.5 5.5a1.5 1.5 0 1 0 0 .01M14.5 5.5a1.5 1.5 0 1 0 0 .01"/></svg>Pets</a><a href="/category/services" data-cat="Services"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4a4 4 0 0 0-4 5l-7 7 4 4 7-7a4 4 0 0 0 5-4l-3 1-2-2 1-3z"/></svg>Services</a></div></nav>
+</header>
+
+<main>
+
+<!-- Hero -->
+<section class="hv-a">
+ <div class="wrap a-top">
+  <span class="gtag"><span class="glow" aria-hidden="true"></span><span class="glass"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l1.9 6.1L20 10l-6.1 1.9L12 18l-1.9-6.1L4 10l6.1-1.9z"/></svg>The second-hand marketplace for the UK</span></span>
+  <h1 class="hl">Good things, found nearby.</h1>
+  <p class="lead">Buy and sell second-hand phones, furniture, cars and more with people near you, across the UK.</p>
+  <div class="slot"><div id="sb" class="sb">
+ <form class="search" id="search" role="search">
+  <label for="q"><small>What</small><input id="q" type="search" placeholder="Search for anything" autocomplete="off"></label>
+  <label for="where"><small>Where</small><input id="where" type="text" placeholder="Town or postcode"></label>
+  <button class="go" type="submit" aria-label="Search"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" style="stroke-width:2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="go-t" style="display:none">Search</span></button>
+ </form>
+ <div class="popular" id="popular"><span>Popular:</span><a href="/search?q=mobile+phones" data-q="Mobile phones">Mobile phones</a><a href="/search?q=sofas" data-q="Sofas">Sofas</a><a href="/search?q=used+cars" data-q="Used cars">Used cars</a><a href="/search?q=flats+to+rent" data-q="Flats to rent">Flats to rent</a></div>
+</div></div>
+ </div>
+<nav class="bento-wrap" aria-label="Shop by category">
+ <div class="bento">
+  <div class="brow r1"><a class="bt t-car" href="/category/cars" data-cat="Cars"><b>Cars</b><img src="img/cut-car.png" alt="" loading="lazy"></a><a class="bt t-prop" href="/category/property" data-cat="Property"><b>Property</b><span class="house"><img src="img/flat.jpg" alt="" width="800" height="800"></span></a><a class="bt t-home" href="/category/home-and-furniture" data-cat="Home &amp; furniture"><b>Home and furniture</b><img src="img/cut-furniture.png" alt="" loading="lazy"></a><a class="bt t-mob" href="/category/mobiles" data-cat="Mobiles"><b>Mobiles</b><img src="img/cut-phone.png" alt="" loading="lazy"></a></div>
+  <div class="brow r2"><a class="bt t-elec" href="/category/electronics" data-cat="Electronics"><b>Electronics</b><img src="img/cut-controller.png" alt="" loading="lazy"></a><a class="bt t-bike" href="/category/bikes" data-cat="Bikes"><b>Bikes</b><img src="img/cut-bike.png" alt="" loading="lazy"></a><a class="bt t-jobs" href="/category/jobs" data-cat="Jobs"><b>Jobs<span class="dsk"> and part-time work</span></b><img src="img/cut-coffee.png" alt="" loading="lazy"></a><a class="bt all" href="/categories" data-soon="All categories"><b>All categories</b><small>Fashion, pets, jobs and more</small><i><svg class="ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div>
+ </div>
+ <div class="sellp"><div><h2>Sell something today</h2><small>Free to post, live in about a minute</small></div><div class="steps3"><span><i><svg class="ic" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 16a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg></i>Snap photos</span><span><i><svg class="ic" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8L3 12zM8 8h.01"/></svg></i>Set a price</span><span><i><svg class="ic" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5z"/></svg></i>Chat and sell</span></div><button class="btn" type="button" data-post>Post an ad</button></div>
+</nav>
+</section>
+
+
+
+<section class="wrap" id="fresh" style="padding-top:24px">
+ <div class="head">
+  <div><h2 id="feedTitle">Fresh finds near you</h2><p class="sub" id="feedSub">New listings around London, updated as they go live.</p></div>
+  <div class="tabs" role="tablist" aria-label="Sort listings" id="sort">
+   <button role="tab" aria-selected="true" data-s="you">For you</button>
+   <button role="tab" aria-selected="false" data-s="near">Nearest</button>
+   <button role="tab" aria-selected="false" data-s="new">Newest</button>
+  </div>
+ </div>
+ <div class="status" id="status" aria-live="polite"></div>
+ <div class="grid" id="grid"><article class="ad"><div class="ph"><img src="img/phone.jpg" alt="iPhone 16, 128 GB, battery 96%" width="800" height="800" loading="lazy"><span class="tag">Featured</span><button class="heart" type="button" data-save="phone" aria-pressed="false" aria-label="Save iPhone 16, 128 GB, battery 96%"><span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg></span></button></div><div><h3><a href="/ad/phone">iPhone 16, 128 GB, battery 96%</a></h3><div class="row"><span class="price">£420</span><span class="ok">Verified</span></div><span class="meta">Clapham, London · 2 h ago</span></div></article><article class="ad"><div class="ph"><img src="img/sofa.jpg" alt="3-seater sofa, grey fabric" width="800" height="800" loading="lazy"><button class="heart" type="button" data-save="sofa" aria-pressed="false" aria-label="Save 3-seater sofa, grey fabric"><span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg></span></button></div><div><h3><a href="/ad/sofa">3-seater sofa, grey fabric</a></h3><div class="row"><span class="price">£240</span></div><span class="meta">Islington, London · 7 h ago</span></div></article><article class="ad"><div class="ph"><img src="img/bike.jpg" alt="Mountain bike, 21-speed, new tyres" width="800" height="800" loading="lazy"><button class="heart" type="button" data-save="bike" aria-pressed="false" aria-label="Save Mountain bike, 21-speed, new tyres"><span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg></span></button></div><div><h3><a href="/ad/bike">Mountain bike, 21-speed, new tyres</a></h3><div class="row"><span class="price">£180</span><span class="ok">Verified</span></div><span class="meta">Hackney, London · 3 h ago</span></div></article><article class="ad"><div class="ph"><img src="img/flat.jpg" alt="2-bed flat with balcony, near the station" width="800" height="800" loading="lazy"><span class="tag">Featured</span><button class="heart" type="button" data-save="flat" aria-pressed="false" aria-label="Save 2-bed flat with balcony, near the station"><span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg></span></button></div><div><h3><a href="/ad/flat">2-bed flat with balcony, near the station</a></h3><div class="row"><span class="price">£1,150 <small>pcm</small></span></div><span class="meta">Stratford, London · Yesterday</span></div></article><article class="ad"><div class="ph"><img src="img/console.jpg" alt="PlayStation 5 with 2 controllers" width="800" height="800" loading="lazy"><button class="heart" type="button" data-save="console" aria-pressed="false" aria-label="Save PlayStation 5 with 2 controllers"><span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg></span></button></div><div><h3><a href="/ad/console">PlayStation 5 with 2 controllers</a></h3><div class="row"><span class="price">£390</span></div><span class="meta">Brixton, London · 5 h ago</span></div></article><article class="ad"><div class="ph"><img src="img/car.jpg" alt="Fiat 126 classic, fully restored" width="800" height="800" loading="lazy"><button class="heart" type="button" data-save="car" aria-pressed="false" aria-label="Save Fiat 126 classic, fully restored"><span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg></span></button></div><div><h3><a href="/ad/car">Fiat 126 classic, fully restored</a></h3><div class="row"><span class="price">£6,500</span><span class="ok">Verified</span></div><span class="meta">Richmond, London · 5 h ago</span></div></article><article class="ad"><div class="ph"><img src="img/table.jpg" alt="Oak dining table, seats 6" width="800" height="800" loading="lazy"><button class="heart" type="button" data-save="table" aria-pressed="false" aria-label="Save Oak dining table, seats 6"><span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg></span></button></div><div><h3><a href="/ad/table">Oak dining table, seats 6</a></h3><div class="row"><span class="price">£150</span></div><span class="meta">Peckham, London · Yesterday</span></div></article><article class="ad"><div class="ph"><img src="img/cafe.jpg" alt="Part-time barista, weekends" width="800" height="800" loading="lazy"><button class="heart" type="button" data-save="cafe" aria-pressed="false" aria-label="Save Part-time barista, weekends"><span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg></span></button></div><div><h3><a href="/ad/cafe">Part-time barista, weekends</a></h3><div class="row"><span class="price">£12.50 <small>/ hour</small></span></div><span class="meta">Shoreditch, London · 1 h ago</span></div></article></div>
+ <div class="center"><button class="btn ghost" type="button" data-soon="All listings">View all listings</button></div>
+ <p class="note">Sample listings for this preview. Photos from Unsplash.</p>
+</section>
+
+<section class="wrap sec" id="services">
+ <div class="svp2">
+  <div class="svl"><span class="kick"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l1.9 6.1L20 10l-6.1 1.9L12 18l-1.9-6.1L4 10l6.1-1.9z"/></svg>Coming soon</span><h2>Local services, from people near you</h2><p>Book trusted help for your home, right where you buy and sell. Leave your email and we will tell you when it launches in your area.</p><form id="notify" class="pill"><label for="em"><small>Email</small><input id="em" type="email" placeholder="you@example.com" required></label><button class="btn" type="submit">Notify me</button></form><p class="msg" id="notifyMsg" aria-live="polite"></p><span class="fine">One email when services launch near you.</span></div>
+  <div class="svg4"><a class="sv" href="/services/home-cleaning"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M6 21V10l6-6 6 6v11M10 21v-5h4v5"/></svg><h3>Home cleaning <span>→</span></h3><p>Regular, deep and end-of-tenancy cleans.</p></a><a class="sv" href="/services/electricians"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg><h3>Electricians <span>→</span></h3><p>Repairs, rewiring, sockets and lighting.</p></a><a class="sv" href="/services/plumbing"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z"/></svg><h3>Plumbing <span>→</span></h3><p>Leaks, taps, toilets and boiler checks.</p></a><a class="sv" href="/services/handyman"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4a4 4 0 0 0-4 5l-7 7 4 4 7-7a4 4 0 0 0 5-4l-3 1-2-2 1-3z"/></svg><h3>Handyman <span>→</span></h3><p>Flat-pack, shelves, odd jobs and small repairs.</p></a></div>
+ </div>
+</section>
+
+<section class="sell2" id="sell">
+ <div class="wrap in">
+  <div>
+   <h2>Sell in the time it takes to make a coffee.</h2>
+   <button class="btn" type="button" data-post>Post an ad, it's free</button>
+   <div class="ticks">
+    <span><svg class="ic" width="16" height="16" viewBox="0 0 24 24" style="color:#0b5c49;stroke-width:2.4" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Posting is free</span>
+    <span><svg class="ic" width="16" height="16" viewBox="0 0 24 24" style="color:#0b5c49;stroke-width:2.4" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Every listing is reviewed before it goes live</span>
+   </div>
+  </div>
+  <ol class="vsteps">
+    <li><b class="n">1</b><div><h3>Take a few photos</h3><p>Good light and a clear background help it sell faster.</p></div></li>
+    <li><b class="n">2</b><div><h3>Set your price</h3><p>Add a short, honest description and where to collect it.</p></div></li>
+    <li><b class="n">3</b><div><h3>Chat and hand it over</h3><p>Buyers contact you by chat or phone. Meet somewhere public.</p></div></li>
+  </ol>
+ </div>
+</section>
+
+<section class="wrap sec trustsec">
+ <h2>Why people trust The MagicGuru</h2>
+ <div class="trust2">
+  <div><span class="badge"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></span><h3>Signed-in sellers</h3><p>Every listing comes from a signed-in account.</p></div>
+  <div><span class="badge"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6l8-3zM9 12l2 2 4-4"/></svg></span><h3>Reviewed listings</h3><p>Our team checks listings before they go live.</p></div>
+  <div><span class="badge"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8L3 12z"/><path d="M8 8h.01"/></svg></span><h3>Free to post</h3><p>Listing an item costs nothing.</p></div>
+  <div><span class="badge"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM4 9h16M9 20V9"/></svg></span><h3>Clear listing details</h3><p>Photos, location and the details buyers ask about.</p></div>
+ </div>
+</section>
+
+<section class="wrap sec">
+ <div class="head"><div><h2>Popular on The MagicGuru</h2></div></div>
+ <div class="seo" id="seo"><nav aria-label="Phones &amp; electronics"><h3 class="seoh">Phones &amp; electronics</h3><a href="/used-mobile-phones">Used mobile phones</a><a href="/tablets-and-ipads">Tablets &amp; iPads</a><a href="/phone-accessories">Phone accessories</a><a href="/laptops-and-computers">Laptops &amp; computers</a><a href="/tvs-and-audio">TVs &amp; audio</a><a href="/games-and-consoles">Games &amp; consoles</a></nav><nav aria-label="Vehicles"><h3 class="seoh">Vehicles</h3><a href="/used-cars">Used cars</a><a href="/motorcycles">Motorcycles</a><a href="/scooters">Scooters</a><a href="/bicycles">Bicycles</a><a href="/vans-and-commercial-vehicles">Vans &amp; commercial vehicles</a><a href="/spare-parts">Spare parts</a></nav><nav aria-label="Home &amp; furniture"><h3 class="seoh">Home &amp; furniture</h3><a href="/sofas-and-dining">Sofas &amp; dining</a><a href="/beds-and-wardrobes">Beds &amp; wardrobes</a><a href="/home-decor-and-garden">Home decor &amp; garden</a><a href="/kids-furniture">Kids’ furniture</a><a href="/washing-machines">Washing machines</a><a href="/fridges">Fridges</a></nav><nav aria-label="Property &amp; jobs"><h3 class="seoh">Property &amp; jobs</h3><a href="/houses-and-flats-to-rent">Houses &amp; flats to rent</a><a href="/houses-and-flats-for-sale">Houses &amp; flats for sale</a><a href="/shops-and-offices-to-rent">Shops &amp; offices to rent</a><a href="/it-and-developer-jobs">IT &amp; developer jobs</a><a href="/driver-jobs">Driver jobs</a><a href="/sales-and-marketing-jobs">Sales &amp; marketing jobs</a></nav></div>
+</section>
+
+<section class="wrap sec faq">
+ <div>
+  <h2>A local marketplace for pre-loved finds</h2>
+  <p>The MagicGuru is a free classified ads site for buying and selling second-hand items near you. Find used phones, tablets, laptops, cars, bikes, furniture and fashion from local sellers, or list your own things in a few minutes.</p>
+ </div>
+ <div id="faq"><details open><summary>Is it free to post an ad?</summary><p>Yes. Posting an ad on The MagicGuru is free.</p></details><details><summary>How do I contact a seller?</summary><p>Open the listing and message the seller in the app, or call them if they have shared a phone number.</p></details><details><summary>How do I stay safe when buying second-hand?</summary><p>Meet in a public place, check the item before you pay, and use a secure payment method.</p></details><details><summary>Are listings checked?</summary><p>Yes. Every listing comes from a signed-in account, and our team reviews each one before it goes live.</p></details></div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap foot">
+  <div><img src="img/logo-dark-bg.png" alt="The MagicGuru" width="199" height="40" style="height:40px;width:auto"><p>Good findings, all in one place. Buy and sell second-hand near you. iPhone and Android apps coming soon.</p></div>
+  <nav aria-label="Marketplace"><b>Marketplace</b><a href="#fresh">All listings</a><a href="#sell">Sell an item</a><a href="/category/cars">Cars</a><a href="/category/mobiles">Mobiles</a><a href="/category/home-and-furniture">Furniture</a></nav>
+  <nav aria-label="Services"><b>Services</b><a href="#services">Home cleaning</a><a href="#services">Electrical</a><a href="#services">Plumbing</a><a href="#services">Handyman</a></nav>
+  <nav aria-label="Help"><b>Help</b><a href="/help">Help centre</a><a href="/safety">Safety tips</a><a href="/posting-rules">Posting rules</a><a href="/contact">Contact us</a></nav>
+  <nav aria-label="Company"><b>Company</b><a href="/about">About us</a><a href="/terms">Terms of use</a><a href="/privacy">Privacy policy</a><a href="/cookies">Cookie policy</a></nav>
+ </div>
+ <div class="wrap legal"><span>© 2026 The MagicGuru. All rights reserved.</span><span>Made for buying and selling locally across the UK</span></div>
+</footer>
+<div id="toast" role="status"></div>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const BASE=($('.logo img').src||'').replace(/img\/logo\.png.*$/,'');
+const pic=u=>/^(blob:|data:|https?:)/.test(u)?u:BASE+u;
+const ic=(d,s=18)=>`<svg class="ic" width="${s}" height="${s}" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+const CATS=[
+ ['Cars','M3 16v-3l2-5h14l2 5v3H3zM3 13h18M7 16v3M17 16v3'],
+ ['Property','M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6'],
+ ['Mobiles','M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zM11 18h2'],
+ ['Electronics','M3 4h18v12H3zM8 20h8M12 16v4'],
+ ['Home & furniture','M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3M3 11h18v6H3zM5 17v2M19 17v2'],
+ ['Bikes','M5.5 17.5a3.5 3.5 0 1 0 0-.01M18.5 17.5a3.5 3.5 0 1 0 0-.01M5.5 17.5L9 9h6l3.5 8.5M9 9l3 8.5 3-8.5M8 6h3'],
+ ['Jobs','M3 8h18v12H3zM9 8V5h6v3M3 13h18'],
+ ['Fashion','M8 3L3 6l2 4 3-1v12h8V9l3 1 2-4-5-3a4 4 0 0 1-8 0z'],
+ ['Pets','M12 13c-3 0-5 3-5 5s2 2 5 2 5 0 5-2-2-5-5-5zM6 9.5a1.5 1.5 0 1 0 0 .01M18 9.5a1.5 1.5 0 1 0 0 .01M9.5 5.5a1.5 1.5 0 1 0 0 .01M14.5 5.5a1.5 1.5 0 1 0 0 .01'],
+ ['Services','M15 4a4 4 0 0 0-4 5l-7 7 4 4 7-7a4 4 0 0 0 5-4l-3 1-2-2 1-3z']
+];
+const ADS=[
+ {id:'phone',t:'iPhone 16, 128 GB, battery 96%',p:420,c:'Mobiles',w:'Clapham, London',m:120,d:2.1,img:'img/phone.jpg',f:1,v:1},
+ {id:'sofa',t:'3-seater sofa, grey fabric',p:240,c:'Home & furniture',w:'Islington, London',m:420,d:3.3,img:'img/sofa.jpg'},
+ {id:'bike',t:'Mountain bike, 21-speed, new tyres',p:180,c:'Bikes',w:'Hackney, London',m:180,d:1.4,img:'img/bike.jpg',v:1},
+ {id:'flat',t:'2-bed flat with balcony, near the station',p:1150,u:'pcm',c:'Property',w:'Stratford, London',m:1500,d:5.2,img:'img/flat.jpg',f:1},
+ {id:'console',t:'PlayStation 5 with 2 controllers',p:390,c:'Electronics',w:'Brixton, London',m:300,d:4.8,img:'img/console.jpg'},
+ {id:'car',t:'Fiat 126 classic, fully restored',p:6500,c:'Cars',w:'Richmond, London',m:300,d:8.4,img:'img/car.jpg',v:1},
+ {id:'table',t:'Oak dining table, seats 6',p:150,c:'Home & furniture',w:'Peckham, London',m:1440,d:4.6,img:'img/table.jpg'},
+ {id:'cafe',t:'Part-time barista, weekends',p:12.5,u:'/ hour',c:'Jobs',w:'Shoreditch, London',m:60,d:2.9,img:'img/cafe.jpg'}
+];
+const SEO=[
+ ['Phones & electronics',['Used mobile phones','Tablets & iPads','Phone accessories','Laptops & computers','TVs & audio','Games & consoles']],
+ ['Vehicles',['Used cars','Motorcycles','Scooters','Bicycles','Vans & commercial vehicles','Spare parts']],
+ ['Home & furniture',['Sofas & dining','Beds & wardrobes','Home decor & garden','Kids’ furniture','Washing machines','Fridges']],
+ ['Property & jobs',['Houses & flats to rent','Houses & flats for sale','Shops & offices to rent','IT & developer jobs','Driver jobs','Sales & marketing jobs']]
+];
+const FAQ=[
+ ['Is it free to post an ad?','Yes. Posting an ad on The MagicGuru is free.'],
+ ['How do I contact a seller?','Open the listing and message the seller in the app, or call them if they have shared a phone number.'],
+ ['How do I stay safe when buying second-hand?','Meet in a public place, check the item before you pay, and use a secure payment method.'],
+ ['Are listings checked?','Yes. Every listing comes from a signed-in account, and our team reviews each one before it goes live.']
+];
+const st={cat:null,q:'',sort:'you',saved:false};
+let saved=new Set();try{saved=new Set(JSON.parse(localStorage.getItem('mg2-saved')||'[]'))}catch(e){}
+const keep=()=>{try{localStorage.setItem('mg2-saved',JSON.stringify([...saved]))}catch(e){}};
+const money=n=>'£'+(n%1?n.toFixed(2):n.toLocaleString('en-GB'));
+const ago=m=>m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':m<2880?'Yesterday':Math.round(m/1440)+' days ago';
+const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),2400)};
+
+
+const QMAP={'mobile phones':'Mobiles','sofas':'Home & furniture','used cars':'Cars','flats to rent':'Property'};
+function render(){
+ let list=ADS.filter(a=>(!st.cat||a.c===st.cat)&&(!st.saved||saved.has(a.id)));
+ if(st.q){const q=st.q.toLowerCase(),c=QMAP[q];list=list.filter(a=>c?a.c===c:(a.t+' '+a.c+' '+a.w).toLowerCase().includes(q))}
+ if(st.sort==='near')list=[...list].sort((a,b)=>a.d-b.d);
+ if(st.sort==='new')list=[...list].sort((a,b)=>a.m-b.m);
+ $('#feedTitle').textContent=st.saved?'Your saved ads':st.q?`Results for “${st.q}”`:st.cat||'Fresh finds near you';
+ const filtered=st.q||st.cat||st.saved;
+ $('#status').innerHTML=filtered?`<span>${list.length} ${list.length===1?'listing':'listings'}</span><button type="button" id="clear">Show all</button>`:'';
+ $('#clear')?.addEventListener('click',()=>{Object.assign(st,{cat:null,q:'',saved:false});$('#q').value='';sync();render()});
+ $('#grid').innerHTML=list.length?list.map(a=>`
+  <article class="ad">
+   <div class="ph"><img src="${esc(pic(a.img))}" alt="${esc(a.t)}" width="800" height="800" loading="lazy">${a.f?'<span class="tag">Featured</span>':''}
+    <button class="heart" type="button" data-save="${a.id}" aria-pressed="${saved.has(a.id)}" aria-label="Save ${esc(a.t)}"><span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg></span></button></div>
+   <div><h3><a href="/ad/${a.id}">${esc(a.t)}</a></h3>
+    <div class="row"><span class="price">${money(a.p)}${a.u?` <small>${esc(a.u)}</small>`:''}</span>${a.v?'<span class="ok">Verified</span>':''}</div>
+    <span class="meta">${esc(a.w)} · ${ago(a.m)}</span></div>
+  </article>`).join(''):`<div class="empty"><b style="font-size:19px;color:var(--ink)">${st.saved?'Nothing saved yet':'Nothing here yet'}</b><span>${st.saved?'Tap the heart on a listing to keep it here.':'Be the first to list something in this category.'}</span><button class="btn" type="button" data-post>Post an ad</button></div>`;
+ $('#savedCount').textContent=saved.size||'';
+}
+function sync(){$$('#rail [data-cat]').forEach(b=>b.dataset.cat===st.cat?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));$$('#sort button').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.s===st.sort)))}
+const toFeed=()=>$('#fresh').scrollIntoView({block:'start'});
+
+document.addEventListener('click',e=>{
+ const t=e.target.closest('button,a');if(!t)return;
+ const hr=t.tagName==='A'?t.getAttribute('href'):null;
+ if(hr&&hr.startsWith('/')&&!t.dataset.cat&&!t.dataset.q){e.preventDefault();if(hr==='/'){scrollTo({top:0})}else{toast('On the live site this opens '+hr)}return}
+ if(t.dataset.cat){e.preventDefault();st.cat=st.cat===t.dataset.cat?null:t.dataset.cat;st.q='';st.saved=false;sync();render();toFeed()}
+ else if(t.dataset.save){const id=t.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);keep();t.setAttribute('aria-pressed',String(saved.has(id)));$('#savedCount').textContent=saved.size||'';toast(saved.has(id)?'Saved':'Removed from saved');if(st.saved)render()}
+ else if(t.dataset.q){e.preventDefault();$('#q').value=t.dataset.q;st.q=t.dataset.q;st.cat=null;st.saved=false;sync();render();toFeed()}
+ else if(t.dataset.s){st.sort=t.dataset.s;sync();render()}
+ else if(t.hasAttribute('data-post')){toast('This opens the Post an ad page')}
+ else if(t.dataset.soon){toast(t.dataset.soon+' opens on the inner pages')}
+ else if(t.id==='savedBtn'){st.saved=true;st.cat=null;st.q='';sync();render();toFeed()}
+ else if(t.id==='locBtn'){$('#where').focus()}
+});
+$('#search').addEventListener('submit',e=>{e.preventDefault();st.q=$('#q').value.trim();st.cat=null;st.saved=false;const w=$('#where').value.trim();if(w){$('#locName').textContent=w;$('#feedSub').textContent=`New listings around ${w}, updated as they go live.`}sync();render();toFeed()});
+$('#notify').addEventListener('submit',e=>{e.preventDefault();$('#notifyMsg').textContent='Thanks. In this preview no email is sent.';e.target.reset()});
+{const main=$('#search'),slot=$('#hslot'),hs=$('#search2'),q2=$('#q2'),w2=$('#where2'),hdr=$('#top');
+ let docked=null,raf=0;
+ const setDock=on=>{if(on===docked)return;docked=on;slot.classList.toggle('on',on);
+  slot.setAttribute('aria-hidden',String(!on));slot.querySelectorAll('input,button').forEach(el=>el.tabIndex=on?0:-1);
+  if(!on&&slot.contains(document.activeElement))document.activeElement.blur()};
+ const tick=()=>{raf=0;const r=main.getBoundingClientRect();setDock(r.top+r.height*.8<hdr.getBoundingClientRect().bottom)};
+ const ask=()=>{if(!raf)raf=requestAnimationFrame(tick)};
+ addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);
+ tick();
+ [[$('#q'),q2],[$('#where'),w2]].forEach(([x,y])=>{x.addEventListener('input',()=>y.value=x.value);y.addEventListener('input',()=>x.value=y.value)});
+ hs.addEventListener('submit',e=>{e.preventDefault();$('#q').value=q2.value;$('#where').value=w2.value;main.requestSubmit()});
+}
+const top=$('#top');addEventListener('scroll',()=>top.classList.toggle('scrolled',scrollY>8),{passive:true});
+render();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
