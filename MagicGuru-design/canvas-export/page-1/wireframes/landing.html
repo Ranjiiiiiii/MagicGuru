@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1440">
+<title>Marketplace landing page</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fff}
+a{color:#15171a;text-decoration:none}a:hover{text-decoration:underline}
+input,select,button{font:inherit}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.card{transition:box-shadow .2s}.card:hover{box-shadow:0 8px 24px rgba(21,23,26,.10)}
+@media (prefers-reduced-motion: reduce){.card{transition:none}}
+</style>
+<style>html,body{margin:0;padding:0}body{width:1440px;background:#ffffff}</style>
+</head>
+<body>
+
+
+<div id="top" style="font-family: Inter, system-ui, sans-serif; color: #15171a; background: #ffffff; min-width: 0">
+
+
+
+<div style="background: #e8efff; border-bottom: 1px solid #c3d1fb; color: #1f3a9e; font-size: 13px">
+<div style="max-width: 1240px; margin: 0 auto; padding: 10px 24px; display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center">
+<strong>Design notes on.</strong>
+<span>Each blue tag names the site that inspired the section. Turn them off under Tweaks.</span>
+</div>
+</div>
+
+
+
+<header style="background: #15171a; border-bottom: 1px solid #2a2d33">
+<div style="max-width: 1240px; margin: 0 auto; padding: 12px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="#top" style="display: flex; align-items: center; text-decoration: none">
+<img src="data:image/png;base64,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" alt="The MagicGuru home" style="height: 42px; width: auto; display: block">
+</a>
+<button type="button" style="display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border: 1px solid #d5d8d2; border-radius: 999px; background: #ffffff; color: #15171a; font-size: 14px; cursor: pointer">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#15171a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>
+All locations
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#575d66" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
+</button>
+<nav aria-label="Account" style="margin-left: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 4px">
+<a href="#" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; font-size: 15px; font-weight: 500; color: #ffffff">Chats</a>
+<a href="#" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; font-size: 15px; font-weight: 500; color: #ffffff">My ads</a>
+<a href="#" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; font-size: 15px; font-weight: 500; color: #ffffff">Saved</a>
+<a href="#" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; font-size: 15px; font-weight: 500; color: #ffffff">Log in</a>
+<a href="#sell" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 20px; margin-left: 6px; border-radius: 999px; background: #fb751a; color: #15171a; font-size: 15px; font-weight: 700; text-decoration: none">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#15171a" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
+Sell
+</a>
+</nav>
+</div>
+
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 24px 10px"><span style="display: inline-block; background: #e8efff; border: 1px dashed #3d5bd9; color: #1f3a9e; font-size: 12px; font-weight: 500; padding: 4px 10px; border-radius: 6px">Location first and a Sell button on every page: OLX · Chats in the top bar: Facebook Marketplace</span></div>
+
+</header>
+
+
+<section style="background: #fff1e6">
+<div style="max-width: 1240px; margin: 0 auto; padding: 56px 24px 52px; display: flex; flex-direction: column; gap: 20px">
+
+<span style="align-self: flex-start; background: #e8efff; border: 1px dashed #3d5bd9; color: #1f3a9e; font-size: 12px; font-weight: 500; padding: 4px 10px; border-radius: 6px">One search box with category and place: Gumtree, dubizzle · Popular searches: OLX</span>
+
+<h1 style="margin: 0; max-width: 780px; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 56px; line-height: 1.04; letter-spacing: -1.5px; font-weight: 700">Buy and sell anything near you</h1>
+<p style="margin: 0; max-width: 620px; font-size: 18px; line-height: 1.5; color: #444a52">Phones, cars, homes, jobs and more. Post a free ad in under a minute and chat with buyers right away.</p>
+<form role="search" style="display: flex; flex-wrap: wrap; gap: 8px; padding: 8px; background: #ffffff; border: 1px solid #d5d8d2; border-radius: 16px; box-shadow: 0 2px 10px rgba(21,23,26,.06); max-width: 980px">
+<label class="sr" for="q">What are you looking for?</label>
+<input id="q" type="search" placeholder="Search for phones, cars, sofas…" style="flex: 3 1 260px; min-width: 0; height: 52px; padding: 0 16px; border: none; border-radius: 10px; font-size: 16px; color: #15171a; background: #ffffff">
+<label class="sr" for="cat">Category</label>
+<select id="cat" style="flex: 1 1 160px; height: 52px; padding: 0 12px; border: 1px solid #e3e5e1; border-radius: 10px; background: #f7f8f6; font-size: 15px; color: #15171a">
+<option>All categories</option><option>Mobiles</option><option>Vehicles</option><option>Property</option><option>Jobs</option>
+</select>
+<label class="sr" for="loc">Location</label>
+<select id="loc" style="flex: 1 1 160px; height: 52px; padding: 0 12px; border: 1px solid #e3e5e1; border-radius: 10px; background: #f7f8f6; font-size: 15px; color: #15171a">
+<option>All locations</option><option>Use my location</option>
+</select>
+<button type="submit" style="flex: 0 0 auto; height: 52px; padding: 0 28px; border: none; border-radius: 10px; background: #fb751a; color: #15171a; font-size: 16px; font-weight: 700; cursor: pointer">Search</button>
+</form>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<span style="font-size: 14px; color: #444a52; margin-right: 4px">Popular:</span>
+
+<a href="#" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border: 1px solid #d5d8d2; border-radius: 999px; background: #ffffff; font-size: 14px">iPhone</a>
+
+<a href="#" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border: 1px solid #d5d8d2; border-radius: 999px; background: #ffffff; font-size: 14px">Used cars</a>
+
+<a href="#" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border: 1px solid #d5d8d2; border-radius: 999px; background: #ffffff; font-size: 14px">2-bed flat</a>
+
+<a href="#" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border: 1px solid #d5d8d2; border-radius: 999px; background: #ffffff; font-size: 14px">Games console</a>
+
+<a href="#" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border: 1px solid #d5d8d2; border-radius: 999px; background: #ffffff; font-size: 14px">Sofa</a>
+
+<a href="#" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border: 1px solid #d5d8d2; border-radius: 999px; background: #ffffff; font-size: 14px">Bicycle</a>
+
+</div>
+</div>
+</section>
+
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 48px 24px 16px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 30px; letter-spacing: -0.5px">Browse categories</h2>
+<a href="#" style="font-size: 15px; font-weight: 600; color: #b84d07">All categories →</a>
+</div>
+
+<span style="align-self: flex-start; background: #e8efff; border: 1px dashed #3d5bd9; color: #1f3a9e; font-size: 12px; font-weight: 500; padding: 4px 10px; border-radius: 6px">Icon grid of categories on the homepage: dubizzle, OLX</span>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 12px">
+
+<a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 18px 8px 16px; border: 1px solid #e3e5e1; border-radius: 14px; background: #ffffff; text-align: center; font-size: 14px; font-weight: 500; text-decoration: none">
+<span style="width: 52px; height: 52px; border-radius: 14px; background: #fff1e6; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b84d07" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zM11 18h2"></path></svg></span>
+Mobiles
+</a>
+
+<a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 18px 8px 16px; border: 1px solid #e3e5e1; border-radius: 14px; background: #ffffff; text-align: center; font-size: 14px; font-weight: 500; text-decoration: none">
+<span style="width: 52px; height: 52px; border-radius: 14px; background: #fff1e6; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b84d07" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16v-3l2-5h14l2 5v3H3zM3 13h18M7 16v3M17 16v3"></path></svg></span>
+Vehicles
+</a>
+
+<a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 18px 8px 16px; border: 1px solid #e3e5e1; border-radius: 14px; background: #ffffff; text-align: center; font-size: 14px; font-weight: 500; text-decoration: none">
+<span style="width: 52px; height: 52px; border-radius: 14px; background: #fff1e6; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b84d07" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"></path></svg></span>
+Property
+</a>
+
+<a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 18px 8px 16px; border: 1px solid #e3e5e1; border-radius: 14px; background: #ffffff; text-align: center; font-size: 14px; font-weight: 500; text-decoration: none">
+<span style="width: 52px; height: 52px; border-radius: 14px; background: #fff1e6; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b84d07" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h18v12H3zM9 8V5h6v3M3 13h18"></path></svg></span>
+Jobs
+</a>
+
+<a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 18px 8px 16px; border: 1px solid #e3e5e1; border-radius: 14px; background: #ffffff; text-align: center; font-size: 14px; font-weight: 500; text-decoration: none">
+<span style="width: 52px; height: 52px; border-radius: 14px; background: #fff1e6; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b84d07" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 20h8M12 16v4"></path></svg></span>
+Electronics
+</a>
+
+<a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 18px 8px 16px; border: 1px solid #e3e5e1; border-radius: 14px; background: #ffffff; text-align: center; font-size: 14px; font-weight: 500; text-decoration: none">
+<span style="width: 52px; height: 52px; border-radius: 14px; background: #fff1e6; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b84d07" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3M3 11h18v6H3zM5 17v2M19 17v2"></path></svg></span>
+Home &amp; furniture
+</a>
+
+<a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 18px 8px 16px; border: 1px solid #e3e5e1; border-radius: 14px; background: #ffffff; text-align: center; font-size: 14px; font-weight: 500; text-decoration: none">
+<span style="width: 52px; height: 52px; border-radius: 14px; background: #fff1e6; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b84d07" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3L3 6l2 4 3-1v12h8V9l3 1 2-4-5-3a4 4 0 0 1-8 0z"></path></svg></span>
+Fashion
+</a>
+
+<a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 18px 8px 16px; border: 1px solid #e3e5e1; border-radius: 14px; background: #ffffff; text-align: center; font-size: 14px; font-weight: 500; text-decoration: none">
+<span style="width: 52px; height: 52px; border-radius: 14px; background: #fff1e6; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b84d07" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4a4 4 0 0 0-4 5l-7 7 4 4 7-7a4 4 0 0 0 5-4l-3 1-2-2 1-3z"></path></svg></span>
+Services
+</a>
+
+<a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 18px 8px 16px; border: 1px solid #e3e5e1; border-radius: 14px; background: #ffffff; text-align: center; font-size: 14px; font-weight: 500; text-decoration: none">
+<span style="width: 52px; height: 52px; border-radius: 14px; background: #fff1e6; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b84d07" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"></path></svg></span>
+Sports &amp; hobbies
+</a>
+
+<a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 18px 8px 16px; border: 1px solid #e3e5e1; border-radius: 14px; background: #ffffff; text-align: center; font-size: 14px; font-weight: 500; text-decoration: none">
+<span style="width: 52px; height: 52px; border-radius: 14px; background: #fff1e6; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b84d07" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 13c-3 0-5 3-5 5s2 2 5 2 5 0 5-2-2-5-5-5zM6 9.5a1.5 1.5 0 1 0 0 .01M18 9.5a1.5 1.5 0 1 0 0 .01M9.5 5.5a1.5 1.5 0 1 0 0 .01M14.5 5.5a1.5 1.5 0 1 0 0 .01"></path></svg></span>
+Pets
+</a>
+
+</div>
+</section>
+
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 40px 24px 48px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 30px; letter-spacing: -0.5px">Fresh recommendations</h2>
+<div role="tablist" aria-label="Sort the feed" style="display: flex; gap: 4px; padding: 4px; background: #f1f2ef; border-radius: 999px">
+<button role="tab" aria-selected="true" style="min-height: 40px; padding: 0 16px; border: none; border-radius: 999px; background: #ffffff; font-size: 14px; font-weight: 600; box-shadow: 0 1px 3px rgba(0,0,0,.12); cursor: pointer">For you</button>
+<button role="tab" aria-selected="false" style="min-height: 40px; padding: 0 16px; border: none; border-radius: 999px; background: transparent; font-size: 14px; color: #444a52; cursor: pointer">Near you</button>
+<button role="tab" aria-selected="false" style="min-height: 40px; padding: 0 16px; border: none; border-radius: 999px; background: transparent; font-size: 14px; color: #444a52; cursor: pointer">Newest</button>
+</div>
+</div>
+
+<span style="align-self: flex-start; background: #e8efff; border: 1px dashed #3d5bd9; color: #1f3a9e; font-size: 12px; font-weight: 500; padding: 4px 10px; border-radius: 6px">Personal feed: Facebook Marketplace, Vinted · Featured badge: OLX, dubizzle · Verified seller: dubizzle · Save with a heart: Gumtree · Make an offer: Carousell</span>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 20px">
+
+<article class="card" style="display: flex; flex-direction: column; border: 1px solid #e3e5e1; border-radius: 14px; overflow: hidden; background: #ffffff">
+<div style="position: relative">
+<div data-picture-slot="" style="width: 100%; aspect-ratio: 4 / 3; background: #eceeea; display: flex; align-items: center; justify-content: center; color: #575d66; font-size: 13px">Phone photo</div>
+<span style="position: absolute; top: 10px; left: 10px; background: #fb751a; color: #15171a; font-size: 12px; font-weight: 700; padding: 4px 8px; border-radius: 6px">Featured</span>
+<button type="button" aria-label="Save iPhone 14" style="position: absolute; top: 8px; right: 8px; width: 40px; height: 40px; border: none; border-radius: 999px; background: #ffffff; display: flex; align-items: center; justify-content: center; box-shadow: 0 1px 4px rgba(0,0,0,.18); cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#15171a" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"></path></svg></button>
+</div>
+<div style="padding: 14px 14px 16px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-family: 'Space Grotesk', Inter, sans-serif; font-size: 20px; font-weight: 700">£420</div>
+<div style="font-size: 15px; line-height: 1.35">iPhone 14, 128 GB, battery 91%</div>
+<div style="font-size: 13px; color: #575d66">City Centre · 2 h ago</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px"><span style="display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 600; color: #0b5c49; background: #e3f2ec; padding: 3px 8px; border-radius: 6px"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#0b5c49" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>Verified seller</span></div>
+</div>
+</article>
+
+<article class="card" style="display: flex; flex-direction: column; border: 1px solid #e3e5e1; border-radius: 14px; overflow: hidden; background: #ffffff">
+<div style="position: relative">
+<div data-picture-slot="" style="width: 100%; aspect-ratio: 4 / 3; background: #eceeea; display: flex; align-items: center; justify-content: center; color: #575d66; font-size: 13px">Car photo</div>
+<button type="button" aria-label="Save 2019 hatchback" style="position: absolute; top: 8px; right: 8px; width: 40px; height: 40px; border: none; border-radius: 999px; background: #ffffff; display: flex; align-items: center; justify-content: center; box-shadow: 0 1px 4px rgba(0,0,0,.18); cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#15171a" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"></path></svg></button>
+</div>
+<div style="padding: 14px 14px 16px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-family: 'Space Grotesk', Inter, sans-serif; font-size: 20px; font-weight: 700">£9,800</div>
+<div style="font-size: 15px; line-height: 1.35">2019 hatchback, 30,000 miles, one owner</div>
+<div style="font-size: 13px; color: #575d66">North District · Today</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px"><span style="font-size: 12px; font-weight: 600; color: #0b5c49; background: #e3f2ec; padding: 3px 8px; border-radius: 6px">Good price</span></div>
+</div>
+</article>
+
+<article class="card" style="display: flex; flex-direction: column; border: 1px solid #e3e5e1; border-radius: 14px; overflow: hidden; background: #ffffff">
+<div style="position: relative">
+<div data-picture-slot="" style="width: 100%; aspect-ratio: 4 / 3; background: #eceeea; display: flex; align-items: center; justify-content: center; color: #575d66; font-size: 13px">Apartment photo</div>
+<span style="position: absolute; top: 10px; left: 10px; background: #fb751a; color: #15171a; font-size: 12px; font-weight: 700; padding: 4px 8px; border-radius: 6px">Featured</span>
+<button type="button" aria-label="Save 2-bed apartment" style="position: absolute; top: 8px; right: 8px; width: 40px; height: 40px; border: none; border-radius: 999px; background: #ffffff; display: flex; align-items: center; justify-content: center; box-shadow: 0 1px 4px rgba(0,0,0,.18); cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#15171a" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"></path></svg></button>
+</div>
+<div style="padding: 14px 14px 16px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-family: 'Space Grotesk', Inter, sans-serif; font-size: 20px; font-weight: 700">£1,150 <span style="font-size: 14px; font-weight: 500; color: #575d66">/ month</span></div>
+<div style="font-size: 15px; line-height: 1.35">2-bed apartment, balcony, near metro</div>
+<div style="font-size: 13px; color: #575d66">Riverside · Yesterday</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px"><span style="font-size: 12px; font-weight: 600; color: #444a52; background: #f1f2ef; padding: 3px 8px; border-radius: 6px">2 beds · 840 sq ft</span></div>
+</div>
+</article>
+
+<article class="card" style="display: flex; flex-direction: column; border: 1px solid #e3e5e1; border-radius: 14px; overflow: hidden; background: #ffffff">
+<div style="position: relative">
+<div data-picture-slot="" style="width: 100%; aspect-ratio: 4 / 3; background: #eceeea; display: flex; align-items: center; justify-content: center; color: #575d66; font-size: 13px">Bike photo</div>
+<button type="button" aria-label="Save mountain bike" style="position: absolute; top: 8px; right: 8px; width: 40px; height: 40px; border: none; border-radius: 999px; background: #ffffff; display: flex; align-items: center; justify-content: center; box-shadow: 0 1px 4px rgba(0,0,0,.18); cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#15171a" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"></path></svg></button>
+</div>
+<div style="padding: 14px 14px 16px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-family: 'Space Grotesk', Inter, sans-serif; font-size: 20px; font-weight: 700">£180</div>
+<div style="font-size: 15px; line-height: 1.35">Mountain bike, 21-speed, new tyres</div>
+<div style="font-size: 13px; color: #575d66">Old Town · 3 h ago</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px"><span style="font-size: 12px; font-weight: 600; color: #444a52; background: #f1f2ef; padding: 3px 8px; border-radius: 6px">Open to offers</span></div>
+</div>
+</article>
+
+<article class="card" style="display: flex; flex-direction: column; border: 1px solid #e3e5e1; border-radius: 14px; overflow: hidden; background: #ffffff">
+<div style="position: relative">
+<div data-picture-slot="" style="width: 100%; aspect-ratio: 4 / 3; background: #eceeea; display: flex; align-items: center; justify-content: center; color: #575d66; font-size: 13px">Sofa photo</div>
+<button type="button" aria-label="Save 3-seater sofa" style="position: absolute; top: 8px; right: 8px; width: 40px; height: 40px; border: none; border-radius: 999px; background: #ffffff; display: flex; align-items: center; justify-content: center; box-shadow: 0 1px 4px rgba(0,0,0,.18); cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#15171a" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"></path></svg></button>
+</div>
+<div style="padding: 14px 14px 16px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-family: 'Space Grotesk', Inter, sans-serif; font-size: 20px; font-weight: 700">£240</div>
+<div style="font-size: 15px; line-height: 1.35">3-seater sofa, grey fabric</div>
+<div style="font-size: 13px; color: #575d66">Westside · Today</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px"><span style="font-size: 12px; font-weight: 600; color: #3a3f99; background: #eaebff; padding: 3px 8px; border-radius: 6px">Delivery available</span></div>
+</div>
+</article>
+
+<article class="card" style="display: flex; flex-direction: column; border: 1px solid #e3e5e1; border-radius: 14px; overflow: hidden; background: #ffffff">
+<div style="position: relative">
+<div data-picture-slot="" style="width: 100%; aspect-ratio: 4 / 3; background: #eceeea; display: flex; align-items: center; justify-content: center; color: #575d66; font-size: 13px">Console photo</div>
+<span style="position: absolute; top: 10px; left: 10px; background: #fb751a; color: #15171a; font-size: 12px; font-weight: 700; padding: 4px 8px; border-radius: 6px">Featured</span>
+<button type="button" aria-label="Save games console" style="position: absolute; top: 8px; right: 8px; width: 40px; height: 40px; border: none; border-radius: 999px; background: #ffffff; display: flex; align-items: center; justify-content: center; box-shadow: 0 1px 4px rgba(0,0,0,.18); cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#15171a" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"></path></svg></button>
+</div>
+<div style="padding: 14px 14px 16px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-family: 'Space Grotesk', Inter, sans-serif; font-size: 20px; font-weight: 700">£390</div>
+<div style="font-size: 15px; line-height: 1.35">Games console with 2 controllers</div>
+<div style="font-size: 13px; color: #575d66">Harbour · 5 h ago</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px"><span style="display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 600; color: #0b5c49; background: #e3f2ec; padding: 3px 8px; border-radius: 6px"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#0b5c49" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>Verified seller</span></div>
+</div>
+</article>
+
+<article class="card" style="display: flex; flex-direction: column; border: 1px solid #e3e5e1; border-radius: 14px; overflow: hidden; background: #ffffff">
+<div style="position: relative">
+<div data-picture-slot="" style="width: 100%; aspect-ratio: 4 / 3; background: #eceeea; display: flex; align-items: center; justify-content: center; color: #575d66; font-size: 13px">Table photo</div>
+<button type="button" aria-label="Save dining table" style="position: absolute; top: 8px; right: 8px; width: 40px; height: 40px; border: none; border-radius: 999px; background: #ffffff; display: flex; align-items: center; justify-content: center; box-shadow: 0 1px 4px rgba(0,0,0,.18); cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#15171a" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"></path></svg></button>
+</div>
+<div style="padding: 14px 14px 16px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-family: 'Space Grotesk', Inter, sans-serif; font-size: 20px; font-weight: 700">£150</div>
+<div style="font-size: 15px; line-height: 1.35">Wooden dining table, seats 6</div>
+<div style="font-size: 13px; color: #575d66">Hillside · Yesterday</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px"><span style="font-size: 12px; font-weight: 600; color: #444a52; background: #f1f2ef; padding: 3px 8px; border-radius: 6px">Open to offers</span></div>
+</div>
+</article>
+
+<article class="card" style="display: flex; flex-direction: column; border: 1px solid #e3e5e1; border-radius: 14px; overflow: hidden; background: #ffffff">
+<div style="position: relative">
+<div data-picture-slot="" style="width: 100%; aspect-ratio: 4 / 3; background: #eceeea; display: flex; align-items: center; justify-content: center; color: #575d66; font-size: 13px">Company logo</div>
+<button type="button" aria-label="Save barista job" style="position: absolute; top: 8px; right: 8px; width: 40px; height: 40px; border: none; border-radius: 999px; background: #ffffff; display: flex; align-items: center; justify-content: center; box-shadow: 0 1px 4px rgba(0,0,0,.18); cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#15171a" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"></path></svg></button>
+</div>
+<div style="padding: 14px 14px 16px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-family: 'Space Grotesk', Inter, sans-serif; font-size: 20px; font-weight: 700">£14 <span style="font-size: 14px; font-weight: 500; color: #575d66">/ hour</span></div>
+<div style="font-size: 15px; line-height: 1.35">Part-time barista, weekends</div>
+<div style="font-size: 13px; color: #575d66">City Centre · 1 h ago</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px"><span style="font-size: 12px; font-weight: 600; color: #444a52; background: #f1f2ef; padding: 3px 8px; border-radius: 6px">Job · Part-time</span></div>
+</div>
+</article>
+
+</div>
+<div style="display: flex; justify-content: center; padding-top: 8px">
+<button type="button" style="min-height: 48px; padding: 0 28px; border: 1.5px solid #15171a; border-radius: 999px; background: #ffffff; font-size: 15px; font-weight: 600; cursor: pointer">Show more ads</button>
+</div>
+</section>
+
+
+<section id="sell" style="background: #15171a; color: #ffffff">
+<div style="max-width: 1240px; margin: 0 auto; padding: 64px 24px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 18px; min-width: 0">
+
+<span style="align-self: flex-start; background: #e8efff; border: 1px dashed #3d5bd9; color: #1f3a9e; font-size: 12px; font-weight: 500; padding: 4px 10px; border-radius: 6px">Photo-first listing in about a minute: Vinted, OLX</span>
+
+<h2 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 44px; line-height: 1.05; letter-spacing: -1px">Sell it in under a minute</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #c9cdd3; max-width: 480px">Snap a few photos, set your price and you are live. Buyers message you in the app, so your phone number stays private.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center">
+<a href="#" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 999px; background: #fb751a; color: #15171a; font-size: 16px; font-weight: 700; text-decoration: none">Post a free ad</a>
+<a href="#" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 16px; color: #ffffff; font-size: 16px; font-weight: 600; text-decoration: underline">How selling works</a>
+</div>
+</div>
+<ol style="flex: 1 1 440px; margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 16px; min-width: 0">
+
+<li style="background: #23262b; border: 1px solid #33373d; border-radius: 16px; padding: 22px 20px; display: flex; flex-direction: column; gap: 12px">
+<span style="width: 44px; height: 44px; border-radius: 12px; background: #ffffff; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#15171a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 16a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"></path></svg></span>
+<span style="font-size: 13px; font-weight: 600; color: #aeb3ba">Step 1</span>
+<strong style="font-size: 18px">Snap photos</strong>
+<span style="font-size: 14px; line-height: 1.5; color: #c9cdd3">Add up to 10 photos straight from your phone.</span>
+</li>
+
+<li style="background: #23262b; border: 1px solid #33373d; border-radius: 16px; padding: 22px 20px; display: flex; flex-direction: column; gap: 12px">
+<span style="width: 44px; height: 44px; border-radius: 12px; background: #ffffff; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#15171a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8L3 12zM8 8h.01"></path></svg></span>
+<span style="font-size: 13px; font-weight: 600; color: #aeb3ba">Step 2</span>
+<strong style="font-size: 18px">Set your price</strong>
+<span style="font-size: 14px; line-height: 1.5; color: #c9cdd3">See what similar items went for before you choose.</span>
+</li>
+
+<li style="background: #23262b; border: 1px solid #33373d; border-radius: 16px; padding: 22px 20px; display: flex; flex-direction: column; gap: 12px">
+<span style="width: 44px; height: 44px; border-radius: 12px; background: #ffffff; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#15171a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5z"></path></svg></span>
+<span style="font-size: 13px; font-weight: 600; color: #aeb3ba">Step 3</span>
+<strong style="font-size: 18px">Chat and sell</strong>
+<span style="font-size: 14px; line-height: 1.5; color: #c9cdd3">Agree a meetup or ship it, then mark it sold.</span>
+</li>
+
+</ol>
+</div>
+</section>
+
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 64px 24px 24px; display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 30px; letter-spacing: -0.5px">Looking for something big?</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+
+<div style="flex: 1 1 440px; min-width: 0; border: 1px solid #e3e5e1; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 16px; background: #ffffff">
+
+<span style="align-self: flex-start; background: #e8efff; border: 1px dashed #3d5bd9; color: #1f3a9e; font-size: 12px; font-weight: 500; padding: 4px 10px; border-radius: 6px">Make and model quick search: mobile.de, AutoTrader · Price rating: CarGurus</span>
+
+<h3 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 24px">Cars and bikes</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #444a52">Search by make, model and budget. Every car ad shows its mileage, year and a price rating.</p>
+<form style="display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Make<select style="height: 46px; padding: 0 10px; border: 1px solid #d5d8d2; border-radius: 10px; background: #ffffff; font-size: 15px"><option>Any make</option></select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Model<select style="height: 46px; padding: 0 10px; border: 1px solid #d5d8d2; border-radius: 10px; background: #ffffff; font-size: 15px"><option>Any model</option></select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Max price<select style="height: 46px; padding: 0 10px; border: 1px solid #d5d8d2; border-radius: 10px; background: #ffffff; font-size: 15px"><option>No limit</option></select></label>
+<button type="submit" style="align-self: end; height: 46px; border: none; border-radius: 10px; background: #15171a; color: #ffffff; font-size: 15px; font-weight: 700; cursor: pointer">Show cars</button>
+</form>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px; color: #444a52">
+Price rating on every ad:
+<span style="font-weight: 600; color: #0b5c49; background: #e3f2ec; padding: 3px 8px; border-radius: 6px">Good price</span>
+<span style="font-weight: 600; color: #444a52; background: #f1f2ef; padding: 3px 8px; border-radius: 6px">Fair price</span>
+<span style="font-weight: 600; color: #8a3a00; background: #fdeadb; padding: 3px 8px; border-radius: 6px">High price</span>
+</div>
+</div>
+
+<div style="flex: 1 1 440px; min-width: 0; border: 1px solid #e3e5e1; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 16px; background: #ffffff">
+
+<span style="align-self: flex-start; background: #e8efff; border: 1px dashed #3d5bd9; color: #1f3a9e; font-size: 12px; font-weight: 500; padding: 4px 10px; border-radius: 6px">Rent or buy switch and map search: Bayut, Rightmove, Zillow</span>
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 24px">Homes to rent or buy</h3>
+<div role="tablist" aria-label="Rent or buy" style="display: flex; gap: 4px; padding: 4px; background: #f1f2ef; border-radius: 999px">
+<button role="tab" aria-selected="true" style="min-height: 36px; padding: 0 16px; border: none; border-radius: 999px; background: #ffffff; font-size: 14px; font-weight: 600; box-shadow: 0 1px 3px rgba(0,0,0,.12); cursor: pointer">Rent</button>
+<button role="tab" aria-selected="false" style="min-height: 36px; padding: 0 16px; border: none; border-radius: 999px; background: transparent; font-size: 14px; color: #444a52; cursor: pointer">Buy</button>
+</div>
+</div>
+<div style="position: relative; height: 150px; border-radius: 12px; overflow: hidden; background: #e7eee9">
+<svg width="100%" height="150" viewBox="0 0 600 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 40 L600 70 M0 120 L600 95 M140 0 L180 150 M380 0 L420 150" stroke="#ffffff" stroke-width="10" fill="none"></path><path d="M470 0 C 430 60 520 90 600 120 L600 0z" fill="#cfe0f0"></path><rect x="220" y="80" width="90" height="50" rx="6" fill="#d6e6d6"></rect></svg>
+<span style="position: absolute; left: 22%; top: 28%; background: #15171a; color: #ffffff; font-size: 12px; font-weight: 700; padding: 4px 8px; border-radius: 6px">£950</span>
+<span style="position: absolute; left: 52%; top: 52%; background: #fb751a; color: #15171a; font-size: 12px; font-weight: 700; padding: 4px 8px; border-radius: 6px">£1,150</span>
+<span style="position: absolute; left: 74%; top: 18%; background: #15171a; color: #ffffff; font-size: 12px; font-weight: 700; padding: 4px 8px; border-radius: 6px">£1,400</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<label class="sr" for="area">Area</label>
+<input id="area" type="text" placeholder="Area or neighbourhood" style="flex: 2 1 200px; min-width: 0; height: 46px; padding: 0 12px; border: 1px solid #d5d8d2; border-radius: 10px; font-size: 15px">
+<label class="sr" for="beds">Bedrooms</label>
+<select id="beds" style="flex: 1 1 120px; height: 46px; padding: 0 10px; border: 1px solid #d5d8d2; border-radius: 10px; background: #ffffff; font-size: 15px"><option>Any beds</option></select>
+<button type="button" style="flex: 0 0 auto; height: 46px; padding: 0 18px; border: none; border-radius: 10px; background: #15171a; color: #ffffff; font-size: 15px; font-weight: 700; cursor: pointer">Search on map</button>
+</div>
+</div>
+
+</div>
+</section>
+
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 56px 24px; display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 30px; letter-spacing: -0.5px">Safe for buyers and sellers</h2>
+
+<span style="align-self: flex-start; background: #e8efff; border: 1px dashed #3d5bd9; color: #1f3a9e; font-size: 12px; font-weight: 500; padding: 4px 10px; border-radius: 6px">Protected payment: Leboncoin, Wallapop, Kleinanzeigen · Verified profiles: dubizzle · In-app chat: Facebook Marketplace</span>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px">
+
+<div style="border-radius: 16px; background: #f5f6f4; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<span style="width: 48px; height: 48px; border-radius: 12px; background: #ffffff; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b84d07" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6l8-3zM9 12l2 2 4-4"></path></svg></span>
+<h3 style="margin: 4px 0 0; font-size: 18px">Verified profiles</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #444a52">Phone and ID checks earn a badge, so you know who you are dealing with.</p>
+</div>
+
+<div style="border-radius: 16px; background: #f5f6f4; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<span style="width: 48px; height: 48px; border-radius: 12px; background: #ffffff; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b84d07" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5z"></path></svg></span>
+<h3 style="margin: 4px 0 0; font-size: 18px">Chat in the app</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #444a52">Message without sharing your number. Quick replies like “Is this still available?”</p>
+</div>
+
+<div style="border-radius: 16px; background: #f5f6f4; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<span style="width: 48px; height: 48px; border-radius: 12px; background: #ffffff; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b84d07" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 11h12v9H6zM8 11V8a4 4 0 0 1 8 0v3"></path></svg></span>
+<h3 style="margin: 4px 0 0; font-size: 18px">Protected payments</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #444a52">Pay in the app and the seller is paid only once you confirm the item arrived.</p>
+</div>
+
+<div style="border-radius: 16px; background: #f5f6f4; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<span style="width: 48px; height: 48px; border-radius: 12px; background: #ffffff; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b84d07" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4h11l-2 4 2 4H5"></path></svg></span>
+<h3 style="margin: 4px 0 0; font-size: 18px">Report and get help</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #444a52">Flag a suspicious ad in two taps. Reports go straight to our moderation team.</p>
+</div>
+
+</div>
+</section>
+
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 0 24px 64px">
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div style="flex: 3 1 460px; min-width: 0; border-radius: 18px; background: #fff1e6; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+
+<span style="align-self: flex-start; background: #e8efff; border: 1px dashed #3d5bd9; color: #1f3a9e; font-size: 12px; font-weight: 500; padding: 4px 10px; border-radius: 6px">Saved searches with alerts: Gumtree, FINN.no</span>
+
+<h2 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 28px; letter-spacing: -0.5px">Never miss a deal</h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #444a52; max-width: 520px">Save a search and we will tell you as soon as a matching ad goes up.</p>
+<form style="display: flex; flex-wrap: wrap; gap: 10px; max-width: 560px">
+<label class="sr" for="em">Email address</label>
+<input id="em" type="email" placeholder="you@example.com" style="flex: 1 1 240px; min-width: 0; height: 50px; padding: 0 14px; border: 1px solid #d5d8d2; border-radius: 10px; font-size: 15px; background: #ffffff">
+<button type="submit" style="height: 50px; padding: 0 22px; border: none; border-radius: 10px; background: #fb751a; color: #15171a; font-size: 15px; font-weight: 700; cursor: pointer">Create alert</button>
+</form>
+</div>
+<div style="flex: 2 1 320px; min-width: 0; border-radius: 18px; background: #15171a; color: #ffffff; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+
+<span style="align-self: flex-start; background: #e8efff; border: 1px dashed #3d5bd9; color: #1f3a9e; font-size: 12px; font-weight: 500; padding: 4px 10px; border-radius: 6px">Mobile app first: Carousell, Wallapop</span>
+
+<h2 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 28px; letter-spacing: -0.5px">Sell from your phone</h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #c9cdd3">Post with your camera, get chat alerts and reply on the go.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<a href="#" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 18px; border: 1px solid #5a5f66; border-radius: 12px; color: #ffffff; font-size: 15px; font-weight: 600; text-decoration: none">App Store</a>
+<a href="#" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 18px; border: 1px solid #5a5f66; border-radius: 12px; color: #ffffff; font-size: 15px; font-weight: 600; text-decoration: none">Google Play</a>
+</div>
+</div>
+</div>
+</section>
+
+
+<footer style="background: #15171a; color: #ffffff">
+<div style="max-width: 1240px; margin: 0 auto; padding: 48px 24px 28px; display: flex; flex-direction: column; gap: 32px">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAbUAAABYCAYAAAByB2k1AAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAABtaADAAQAAAABAAAAWAAAAADTBcEFAABAAElEQVR4Ae19DZRkx1Veve5Z7a6J8IgklrAMemvICbYhmiUYbIi0PTHCODHRLAbzF87OxrZs4yQ7e2LLBkKmhxP8IwE7CgHLsvHM5AQw2M7OHhP8A5xpGdvyD7DjYyTn8LctIxmZBDyyxP7N9Hv5vlt1q6t7+ue9np6ZntGr3ddVdeveW7fuVNXXVa/6PWOKUHig8EDhgQE9kH78JyYGFC3ECg9siwdK26K1UFp4oPDAvvdA+sBrYtPYOJt+7LUn9n1jiwbuGQ9Eg1iaVifGzVeNTZgkuT01JjYmnbCxMVSYpsi5wHRIsxUKRTgsq+Nvl4vAB5qUSlkEXcgzjbJQr2WiymbdzoSmParfyVO3BqTq0Fc3SbpaStL7ywcbtahaX9PyIi48UHig6YH046+aMBvRAgahrtROR7feN9/kKFKFB3bHA8SFzCG9+9sqAIITiUmnIDgu+IFEO3BtxhVABvGDtUmSGaY1tlnLpGmWM215LFCysgQ0p4ilKCb2MQhVdZIQpiXr6utQFvLaukTfYhRFSwf+65/XKFKEwgOFB5oeSFewUisn50GZKwCt6ZcitbsecHDQ24j0zPMn0o3kDJgrxAkFMaJImihQYEUGdFFACEFCtFPOAZRUSjEmnD5JODNUh/C10SQLI2iHgJnTq7yhLKtQfsZSnQM6tVXaEtitPIwT8JZYlqTLSZqcPvzWep16ilB4oPCA9UD6B6+pRLfcWyv8UXhgVDygWNDVnvTub51N0qjKbT8JDkQ03RS05QISilYotCBhAU3TIYCpWotu1EY9wmmLFIRY4kzoJm/rpjjkHbOCnEfBphIwks1tj0pOCDZFPgd2tMbJVw+++S/nLMPufJ4/vzJuLl8ez1z7oUNrR49OdtxGPf/AB2PR04OH5WGdR1/4krrIdPnwOruUC7lPfb1Ei7LCA4UHCg/08sBYt8L0zAtis7G+gIVYpdTECIc3nOa5MrOgoDhEqgKSJPERggrhI8AbCxRktPhhUq2HQIN0BHoIOVzpSR2dwE0rFH3uvpvSFMhcTHGrxyryNio/Y2eo57P56pWfjKfgk+O7tmp7Yn3KlMoLoak90xfXF1F+siNPo7wCemx68VDw76/iXkn5BFJ1XEdwdQwCaI3yhY6FIfHiOu1ZDElFuvBA4YHCA8PwQMfTjwS0tLG+kmK7kbCSuC1GTv7EBVm1SdrmaQjpFhxCGogsw8XtPqbIJwRENoCO/yIrSiyekAfcwkJJBo1tTil2y5PyLLcSTQ6mlKax6rH2Wl6lqaTmhUds9yUTJROtXHpTHCuliAsPFB4oPFB4YDQ8sGmlJis0ABqQICYCcXIXMJAPm2PS3pNibKHCRdIq4VJZAhWC40KCKVxYltkiVwdIHjtYLDxWUsHNKqG8aLC2sR4KIhZgQzoEK/LSHiqPyKN5Vk4a8qSJVqeL8kJjHmWimzGC5U9jxAS2yR1fsR1o1MzG2KS1xn2WzCnYOIXcGvx6vKWsvFFvye9YJl0yaWmxY3Vf9eRqR3pBHHkP4Bh/xZSS8eg77lseeWMLA5+SHtgMahv43UmaxvSGTOgu5jQvEzrBAMGCgCTdh6UTJrC2wydj0kTK8ois5aMGi0XKo7pUDzmU14kH2lpsod7QLq+qaYGUg0fb5FkSnKakIQham4Aj8oHlrfptXTHKF8A2SdmdCu6eVj2s7/zHPjzt/lprR2+5rRaW7Vo6NfWRsWXXnLBzFacfvWMKJxC3FWjST74aX56S+bSBcfWJVy1H3/nO1i9QO9fcoqbCA1090LL9yEMh6LQTnMztdqGV85O9ZFkaBpaikyOSFY4cuRcKP6TMc7eL+oIQ4CxR65ScrQIgY6lUI8DjwCi0l6uxMGiV5GdwqpxpTV6vD3zSdqebDVMdlG8pw/bspTu/vkp6EQoP7LIHzgDYZrbDhvT8zHj6yTvOYtDMU7+MQ8wT21FXobPwwFY94EFN7qPhlKNXqCAgkzomf+YFA5pAwNnesXkxn5ACgp3j9/KWg3QBEi/AwdLcDrSKWQEYQlRx/LrlyKxaRDZNq2HtfKJKbAGn2ga5kK62UXcYRD9Xdq1ys1ffcGMxwENHFekd84AAzkdfvYAKY1yz6UdfNY14aEF+ZH3l8nkMrKmUX1hxBd1/oHpE50CShVDhgf4e8NuP6fr6GZnZeQQRPdh2XK5S8L1MVl+WLqghSQsfuqChTABJsqKxoEVmBtXrVkKWKJ9alyc1kYmWyClIlgnZjShnTVOkw0hj/eEItGY7uykJ40Mea28TQzUf6vAVMuHqTMzYGeQmW8r2UiaJps5/7COVrian0bj/I3RlaiuIohPQeayNSucuHf2u71ncRC8IuT0g4PCViwvwqX6pGoeDF9L774ijY/dV04feiO1CU0k2GveXrhlbjp7z1nqeSmS70Zgqxv84x469J63jEQA3QJBHa62nsxAtti4H8F8h0t8DAmrypBA8JUQmeMrIvI8P/vcnQEh0UGKLbM6DjC1rYotlIuiFeuXHzCiyYEnIwiBhlRQUZmcAslLALIJmGTNoXtLNSqnI6kEBV2lat6+DAghKl8yhrzbR5a9I0n9ATzd5ykoZmKkXP9OuXHp9XDn88/WaZPfaR5RiMsQTYroF3we6MXSkx6Dyag14BFkrocgN6oHou965CtmjALFFdMQTGBRrplQ6Ht16by39/JvwXMZ03vXVqfTqxpn0s69fxVHmJfw8oxYdvZuyHQNXf+bKpVl08xmONOnj7raC7QoYtf6hCx1VdCcKoGGuwXMjoxfeW+/OWJQUHhjMA3alFqUntJPKZK+Iwd5MkGCQqHmoAmdBZEYXFha7Tk/WEHFEnxDxAWaqIZDxv5d1Kc1bdnAFPFKmtpABaepiUDmNpczxksYgdliEtQQUyMpy/EYT3fAc03joIxaosL3oAUvrC+qiMIGZTxtR3RAwJdM4gaIay/dgWIWDznW1O4puR9lE1/LOBTXovH9zUam2mVZQtuIBrMqm04+++ib0wyX/dI/Lh9bM2EUZJ/hqB/Vy4W+Y4lo3yR+fqqPbLuP5jeei58/XtH6CTXr1ylnk5d46xTjSCGYc4wpqVqdKZYvlwcdJY1q4ryZn05WZyWhyfi2bdMFVeCCbB8bSMxPj6Xo6LewyUaO76jdzP6mz1IKIHsQgPliqBRVO7AQOCwgcQM1ANRwEQnVF4aCwZVZepCDQ1MCKXN2SauplyoNVUObtUPudCG0XMKLxqIBaS/G3m9JzbzMJQA3KxH5hp6w2UuVZB3Ugds23bSbd4J5DNT69Jx+CHJnVo//ixVU0o2PA6coYLc4HagC0o7d019mxooK4BQ+U7oluffuyKoiOVtfSz72hhj5fkd6JfivjQjo+O38a44vsDBIz6R++rg65Gv7G50yjsQAZ+1xX/aKKWMaZ1wFuqMgaZOX35MVTJmlUvQy3TMsXz+MxWyc9EPvCIlF4YHAPlBqNcqUp7qGHnT4kI23vmClRO7mOEaFzrHBbgrIib3UoANiBQOBAMQSk1NdjebVe1mbl+C3RXlKnGuBirpoo4+0BnXLMaxzKkcZLAnjK330KoPY92Hy70dsjlkAvY8+LtOoJaUw7+vjlJzfyTfxiRPFReGDrHggBTbXhXhpW3+jF6Oe8OI4kTQbmUSZ9OUljfNubBqDh5zwJAI3jCV/dOACED+OAaQ2hHqV1idM/eGXFfOXiCnRVO7DEmDBW0vtfPS/A14GhIBUeyOuBUpTgm5z0dXRkSTRV+MmbnZhlLmiWFLuY4SBAjgJyeUkZFCpreVULYlEUrNCkSGVtffy0KSQ2KbBlLKeUgo7yM6/aUCyrNMbKR0CLxp9Fkhn7gbtZYOsSu1p1CpN+qB3K7+g4YzOlLEVceGC3PVAyySL6NH6Q70aRHSTAEe41gMb/bjXGmJcAHwrsuBEGDhyUgeYu6tMx1K+N0S3vqmF79Cj4TuNaa+WPaqZROhIde8dMdLTYhmz1TZEb1ANjWA/dzN6tk79M6xwDCNJxMYEza8eDK2ChEJiwgesqy4+8dPqABWKCA4HepjiIgVpqY1btwY1tJ2z1slyDDDRklFdi1M36uQ3KSsUmzTtB0srf+gOm/C9PqSpTevYLzBhAbuP37vHyIksO6gwCJwWpi3XIBEEW4YkDtqd0slQ2T+/6cOPigcY70jcIFOnq6VX0zgp3UDiS/XgQC9y45/hg99VuLqs0B2QkE+zIL8BneSVPWsbAV9PgtCZALDpvRaJadOs7JjOKF2yFBzJ7oISOGrM3c0628zJktXNTjevwOsGzM9sOLoWUZAJsjK0SpsnDMuF15cqLrEjJ/TfKOYW23OoTHuop4ad0iLV+0hm0Dk0LkXRcqpc8wieI6jgOXWvG/vXPYGV2l4r4uPyiGXPgx99houue1ayP9nUIpIpNgW58k8UXhCLQA0kSzRg+3LjTdREPZS7CznggTec4KAhoHB2M7ZhEnl/IHIChM+M/Vmug6S0EC3RWhnwylqiGuiiXM8hpzdTMiVgjOplTvGAvPJDJA2PonjE5OTfLJM1Oi7Tt5JZu86ThP8pYzIyshmQw2DzLWWjppGlggQsCElIBNchJQpIUiIRLeCy/2ISkL0eZT1ujlVGqZ0ZlmJaaIFM68h2m/JzbTPTPX2YiHOHvFnh/7RpcjT96n0ke/Ig9QAJmGdBOSHXCEBaEquIwU6QLD4yAB1bRd7kFid+auS956LPanyWWLoxxFfblgEcGFnm0nLGm8zYwwRsfygdviibvrecVLfgLD2TxgD3Szw5Mbn7IPE24wdF1vHOGnd4WWga/zUj2ljKycWBQxm4ZUgc7vwchqLJpFiBIvbZuqmJegIJJV+7zLCM/L5RRz6ZAnjAE+eSLD8lhkPKl24zpAWoUT7/8iDG40i8+KN9cWRcHvEwAWq8DtGbbbHlY/Y6lo2jeJNGiKWHyyhNS922530OPs+qXY+Qbk31NKB5o3NdFw2LgFmTjD//jUilNsdfugAt92Y5Ne0Rftxc5skjXvHR1+T0aS3Rs2XEIpvGN3//h6bEXvWcxj63R5OIafjYwl0em4C08kMcDUeOtE9JbZXLmDWF2bDdhiyLpw/iQ3h6oJmDYEWCJooU0EAMwESAAhy2Wz1b+FpVusJFf9DswCXiom1ps1aG+IE1+J6+2qB0sKn3ry0z5pT/TccXW+Ni7zcZv/yzZxAbf7KBNqpM87XYc/oVHSSpC4YGR8UD6mX9fgTErClaydcj+zP/4AiodVvIYW215YeKWJHi50mNexiYIbmU3b568MhcdX873hWpkvFMYst88EG28ZSKVb2RsGXuuBnZ4/LOTdkBEUmlaLnmyOHkLILLZoYJUhpOGz7Q8bcAnTCrrJGwdgT2kh1nwp5cfx/VEi06yUFZsCdtDmgti3zOfaw686jdagG3jAz9rGh9/twxa0UF+1uPk2tup7bVs9stAAWrOWUU0Uh5IP/26LwPMxsUoAJcdo+jeAKzW8YLeznGjF3q/gpiAIRQImHFceADEy2OT9GT0kvfVRqrRhTFPSQ+MNQGN7ffTNtLs2PjvZvewRJ+mIU/WkO0JsjZXWc0tOayKJqZM9M9ux1M7vqnvtl/uvwAebbXxqz9mkr/+PAywA9GZa1Vp42QAohx5LU8ffdAkv4vt/e/7L8LLFRoBjUF5mIaUBGk/6wgD9OnkEJKLdOGBkfNAmvJY76wdJw6YYKT0dTc+5Gso0ptBi2Pb9X3hxe0FDidSAWz4iHHqZCX98PdXoxf/r7mRa3th0FPKAzj9aNtLUJKeyolbOi46LXo8Oz1jW25ZSGMgK8tEjpELMtE//Zlm7I73m9K/+TkT4akd/e5jqWyuGPfGxl7xa6b0tc+xxnQSZltAt2batilb4xMLJvnLT8o9NIKa8tB+vUjjJW1CY4WHCth4XFLGPAJ5ilB4YDQ9kJ7QPoue6vuvgJLkBZxAR8zR7ldhFtDkt23a5yEuIEcejgGhQ6yRVNPfmbqQfnAqHk0fFFY9FTzgD4pIhxeEstM232htJ2nk2Wnd7G0nd+ca0l2QYpcv4ekcpR9fkIMZWr5tsQO29Xf9mEkfsys2BSCJUbG0iG3jvQGLwmIOy/l4rOiG55p0DYdD2tpDJmmho5PfCbrI5p1rbD2Wo/gsPDAyHkg/8xOzaaMRS/9GH7bjAX2bW4+2g/u+L2WOR4AN5SHAhWnVBw7otPMFAC5Gwy+kH3hpNfq+354bGSfAEIxf2jaBi9uwTDPchIv3Ax938Spj7DYxLsIe9EDUeMvNtlvjk/N9c+LW1kgx+60LrXl2cidoeaCDq7PSzVMqsDMxtyLf9aOmgVOO9k0AGGSoGeawUWJjs22+MVhBXmuir32uSf7iATSD2ym2jHKScnnVITF1IpBX+Bg7sDz8i1+UKi3H8D/TN15/BlonMmuOopPRWx+rZ+bPyQh7cKoux5NUEjx09+7HFnNWU7AP6AGcNKygk67o/TDpvxyzDLx14NLdwEp/tG3lOCIo4y6kw3I7HrSM+pM6rsno+IfqyO14gD3jqHQa1zFcFVzMZw11MNZwncPYXkZchD3iAVmp6SzcMklbOJBHSwlI2Cne9mmkddIPgUDbXLrp+ZrcuZgrtlf+ukkBbCmP7yNIuzAAMcxklcYoDNIGHDRJsQWp7VBfCB8HL0N7bKnNTwdo9N8OhAk0qJK5njQ9C96jmflzMKZvuiFGB5nPIcI/yv25+AvmgT3AJ+7D3wvsvzK2pX82+7QbGWCx41lADulWgLMAaOcGlMk9dOhwuuw2pMurfsa48C+G8ewfUwM3YgBB2FqB2CwuxoOGGILTvKCvjriGaw7zBNNFGGEPlELbZJIHQW4As0vin70ZbLnYsYlqfuJnx8VFQNAQEdCw/dgvpGuP9mPJXw5gOwBgi3iPDYG20WKG0EbmpYzt4eXyzVawlUEI2md90CyTPOtxepolI5OaSO+8obot1iTpyrboLZQOxwMR3oSdJjFXY3LfC1qlm7K/YuvR00m0BRLLOHA0Tev2IhhElwCh6hFrOS9YPXYsIA0AxG2MLw+nMf21oN4JXCvg5FXpL5GZIwbnNK4L0D+LuAgj7AH8JtO+joUx+zE/+E8neKbZkVlGYLAsLk/II42FIgxWHBDpFZLafzcbb3m+acy/yKzP/lPT+OCbjWl/QWcvBf3KCGw8qo93pPnANql9IDKt7fM8QaKlnHKBLNurAz2ki3jAF6gbgWQ6m/7UjRPDNCS98xmz0BcPU2eha3ge4FurAWjTto9y1DKwLxPMbP/n/TSuyoQHND+O2Y/dxXLS7ZiwdJGRrUuCFtVaHSovAIrVDYrmTHr4tFTd42OrT+hHveO4zqCK87gqPaoaRlEVdV3AFQ9DWaFj+B5w248EK3TMILBPo7f6yV/gTGgO3NjRLUsoZaLD3R9BlXzozSb55P8QfnQKAcTkgUWT/vVDZuzf/c9AzxaTBLY7fsOsv/NHTIKj+65CGt6i2NrfbCPzzW+0rrGhhHWKbXdAF2DnN99RDhsbCzBvKNuQbtuxOsrNfSrbJtuOSVJld+c44z/p+Vw50TEEIUYcg3YQMGP7PmJkXFmznLzkET7L4dKWZnXJNt0SeGq4j1YDW98gtj5xaRaMJ/syd2BAvTHI3GIf6pe2DlWFpBiZC6j7NMY+t1eLMEIewIOwGNjZbcpm0VFBwxRvIyYRpOPaZPPTlWm5OXhtsyxIpY/9H9N4gP29KSBbIBh5af3TJrnwqYB7CEldseEQiAQ7wtkIaam2ha0Wm9yA9dYhH9pKHVrGOCxjWsvIN6JheNuQxbbjiP6J1axkBZ1c3ovGXutWTihEL5V+jiRPPkqvVZr0as9jv9yxX9ty5tnPRYaxpg0Og9h7TZPR7b9zBFc1M6Cdnxk36wlWWOk0XhZagZ5cAfYQyFZw7SSghTaegQ2zIaFI774HZPuRZvhpmX3bB83Y2G41ohAd2g8O8jIvIQBGR9Eofcwe3mCeg0MCAU3TALahBwDbNa9+D37H5oAtqIBtYVDLtci3AOWaFhthJ/Nqr8oLjytTHaMbb30bsth2HN2/Li1LP3XHLDp1LGOybVuQQGbpFqCYtv2ZoyCgyagAjf0al8iApoCGRC1JkznQJ6OX/u8jOLrP4/s11p81pB+9Y8o8cZHbhVMioy8LXQHQZQiwWwEtzsC+nSxV2DKznRUUuvN5ACs1TMsyKTOmsHyAxM4c5lWxDoRmXlLg9Z1ei4K4CREBEUkBBZIAQNsSZCvyPfa3aGwTA2K2z7bR0WyJazJoAa+AOcUcjy8TVZ6qpaMdb2ycTatxpomjvSGy7Wiiaju9yI+GB9KV6XHcRcDfR8GL2+l2jMmuiJjp+jb7Ny4/ZplWGrYp7UESx4ueL6cetfxfnZssDwBkoZfwfrVl/PhnDrQ1Z9aSSQ5Xo8n+LwvFuI0hwy3Hgfqx1DfcD67YKsNVWWgb1APuoAj7NzqwC0wThNCV/UQuCxuysIwrLGVGbIEppASFLhl904vkN2G+ROpwOaaf892+aOgJ3Ofjiq184zeLarXUA2qwKgsBS9PeN7CT9+Wk/UyHIWxPSB+9dGwuyT2M/JYV2475fbbTEglfM8NK8SF91AIc+7o/FIIyGc+ICV4ewETQjnrLjzR1aN9GDHA7N6wmRbfeu4gXJh7HExHqeDv2dEZAI5Ct4IqHZceQ9CzAV6MCskNq0t5Ug4MiBDAG6cbSiVtWVezILBUgY8qOFSvTzEtBrw+smMqT/8E0fufnBBjImrjDFaRHGX4G0Et93zIA24E73mOu3vtyY/DkkeY3V0i6NjJuCRz5pOHyQK68ZGzjb5NuUTVSmdTMYNV1Dj/KrmW1q9h2zOqp3eNzr3U5apKNafnNWZpwFcTLmAv126O//dsps74hWflYXzfRGKaAm/Fl70DZjgO518ZS9HnX95mWwHFQNss2M5zP6JZ7a+lHX9v3hGRQG+7BmTjI503WIUBgXsXV9I+9LzcB2jFcMa68YRwClK/lFSz4h+sB9GgHT9h/58StKzSpBn1ZVyX+R5co0LmefZ2QRw38RkfeXqH0ghMmuunbTaP2S/K+stL4s0zphaDhBZ47Erhie81vCbDJu9JQqdjOytsASvNuOEv7yKZtFSeQEIQWoAzoI5lM0gVsQx6NqnUO7J4hfcM/xmAtth17OmlECqMX3luHKdV2c/DklxOKTe1l5i/rJv0nR6RvywjGWJAVmoxtmybAyRgvjdU2yW+REN369uUsKlD/FPims/B24FkEbQlzVK1DGUmejnqmkZ/FFePKEmpgOgnd9SzMBc/2emBMOqqCWTCxS+dm3ZzVcXkgY1Y6OCd4C2hk08HAdK/AH0aP/civ9GLZ3rIA2BK+BNS1Wf0QVs6ms12MwShOYFp4SXOBYIYO3RfUlX9EYt2G7PktWe6/XbzE+xdF2KMewKq8gpVbpav5X3gEOyVfbdJ/9DXSzwlg/l4bhGTFZuPV6CXL9a56tr+Aq7S8oQ6B4xifq1kFwbsI3kWM8yriWVzdQh0FJ8Ff68ZQ0HfeA1ipIRCkAoDi/M08gwU3fkuTrP1AWkHOgx9KQpaAe/SSCmxvfzleW/OgayPd0NYC8YszXxuMLNscgh06tfUh470UsmxDXpT7b/EoNcseWDGtNpXKa+aaA/UsK89htEXA/vLlcehq2gEbojc/mnnyHIYdmXRkOXb+0J+a6PkTuO99jYz9cOtRxgV3ckz/R5yJX66uxyZp0Dc2DOFvAxumoSy2CjN/LoFzBuNzLbNEwAi5KupdBmkFV7M9dtvyHtDmB9UdVFMkh+wB+z41glSLYju5k6bTfMu2JKlOhh1eJnWd2Fv0jHCGwPZabEUC2BqPfk7aH/pABjLMZ9t4748xL6FrHDYPtFbkDwtHON1jG9J9w5/ZbevtavHiKfwBKuh3E1h1hBOMNS/BvaKNDZPeef0qlharJindP+wHJ1t/JMfQK6bMxUsTm/wCG1D/GupfxgGIpfZ7llY+yxMv0rXori/Nb9I/AMH9DSt9ReE78/k/xV2h56Ef83AJJTjOmXBjvNFYbtfjVvLTGEDHwFaBX/r/bVI8JPiuv9mkq113W362Ld8vW8N4ne7H1K8cOlYx5ifBt4KLbavhOgl6HXHfANkZMG32yWbJZda1mbyZAp0VUHn1C3XoXAyZIDuB/FRI65aGbLVbGenODuq7CdfD4J8fpn7WoQF6q5ruEy/blZrtwcILYfRPbj5wdcYObYNNMy8bE6bkeNAQ6fieN5BR2UHi5KHfNaXn3jaIaItM+neP4LUyf2VKz35hC10yHth+0OhWJIHNt4Vpd+O8hY42Wk8Ic+A90brXPjpuQ2IyxLftdGE3GyP38kqlM5goK+x3GR2NBz5HEwCWaQDMLIQWTUkApj5oW8QXKXwhW3jsCT0DfvSMyRQri/SNz1gEuM35tyQknIgy/Vi3jhrme9aStTDLKk11Pf5EDd39HH7nwyPqMNVuQ7r7aWul4CkhApbULX8bKOCA6B/s34YPCb7z+jr+pPPR277EFU/PAFs4ccY9mVoL68iebCUNnsMcR2DjNj1fSbOcU9Mp8McZZOrgWc3AR5YKLvTtvqEGjsU2LvoyiyzFqvwIA/xQQf52XNO4xnFpqCExj2tL+lVZhzirzfUShW3/JYhZVdKh27VyLBPA0HvtJ5ghILygE9wE4NrlBs3jtOT63bea5I/fP5CG9BJeRfO7Z8zVpVd2BjTVKsD2XlN65vNcu7TAxWgX3eJ94pxEH4ShPR+WjXzabkNWWuxME3aiuIW2gxlMemcACOfh/MoWqo3RaasAoxWc3pwaRI+8WidJLwxkB8GNdQ/5uZtZ22GBJ4f/IjNXfunyPGyuuV5vJwdUCGC7n/US4PG3Oct2DeSTpvEx5Oeh60L6hhumm+SOqX7l7UJzmIvq7cSt5KFvEdfyVnTsZVnMf3y+5gLasIJrBtf4qLZHfqcmWCUWcvp2QZJcs9kJXSd15WBeX7jJ1YzkFRVVxxbi0rNxIhLH/Dfe9wZz9a5bTPJH75M3VPdTyTdZr39gzlx9y3eaBkBt7JZX9BMxxgFb9LXcetEWQoxpXOqDljIpRjnBnOn+tYw2h92GlI4qkwwn5F0I3M4CkKygag6cYYUYf6iz7mcJmXUKPybezAKdGWNsi67Iaq9z+fZR0+REZuU47OC3SzfWT6JDr1lgQ9/G+G4YsywgmaTnoXMqs97+jDEQc6HP3+ZYfzWeo0YA8rkisWUPYG6fgBL+3ae3rGwHFIzZCbtZk52g3RSNCNAlk7ZwhBM+CW15Bb6mtq2lyi86JQ8lNl9+xKy/9/WiLHrmc3FS61nyehl0XpgAC1FOHnl4cfjE/+ueZcrf9oPZjACwHXzd+8yVX36ZbEW2t43gpe3zIAfNHPAe2Nr8ka3ibeOq4093Dn88bn9kCbINiYnrHnwLn80i4HkibPENAQTd/ZkV6OUg2oaAG/93PsPgfs5cP+V2ku19T6GfjqAcT/rAyibC38MNraBsW5ICookcrsimH6s0ZeRLPfHm6uOmwde4cPynpvy5P7sZbVhQnuHH+Nu88Rlx9La/ORnqxpgbRz5Pf1gK5Yv01jwA/09Bw9mtadlZaazUXIWMcenEbalaGBhFEPFClGnliQLWrSZLz36Bifj4LNRBAGPgC0CThz5iGr9/j2wvbvwedkuwiuMKzVzBCz/JwwsyY7f1PK1Oda2BK7bXvd9vRfpC1o+MWIA0dbe009Fa/OKFdzGxfqUKQ+uZLcA2JCYuduA4swy/FeNQRGb+XoyXLp5BcZ4JrJe2LmWYPHnEvUew22FDAzStKUbHPKGZbY/t9nG2asJVmpOQZzmm6UmMpGXzV4/VzZN/P5NN2Ra48MUIq3T2gTDk6Q+857UYChfpwT2A+SyG9MLgGnZHsmSrJQwwWPDghN1pgpbJ3IGLZVc5yXngsbnhfJa/C+MKQeoOVTogaSU5sCHowM7SN3Q4HBIKdEjz1TkENoN7bAzeD9CpQfxjC2WV5umhb5S4i3E0v4aTeJF1YHY7sk8iBMzgG372KjZzyr2rIaz2NmvuQAm2WttLZYUT5Vyptivpnh/vXjS8EmlDHl92+RtixbZoPvnZ0+aRx+LhWddHE+/vtt7/zN4fM/zkoE/tRXGrB1aQ3ZE+21rt1nIlzNpu1WEn7QQPM008zSrnxK6Tu8aUYwjzcm/NigztM8JqTQNrlFpd3QQuBWC1Q2LS8WT+CNuPgwQC28FXLGCVeK0HaqmbfiFwheDlbFF/DFLfdsrIfZLU9D1hNpANUdQ82TeQAitkJ+Gh3kPrZ02MU3vTHZl2+YBMR5vyEnOt0kzd30vrVA+3TXc8RHzajU6mcY7qV3PwFqz9PRD3Zxk9Dvmdms7L1jyCnF+LeItbKIFACRO8AA2BhNxBmRfeQqKEe2hhkOPFIPi6tF7QaAdBh+DKe29bCdHXfJ0pH7vDbHzo5wW4RS8Von3S3qCdBFIBu4C2lbqHLsttyIMHb4fh8dB0R+YeTIaLQ9JX6dDleqnGCtQswel2EuPv1qII7UsrvYTayk4gPx/S0plxHsefCml7LS1fEHLdS4vmurXRHd6Iu5VvI33cXLw8A/1VXOM56lnNwetZMX5XfGY4iVXMBznvfQyn4kKLMWMyQWO2k4kZMwXBgk/zlkmck7XzUjiRC08bneXyFAKAylAD76nhYIj58l8RsUS1fDoAkZUZ62YJaGIngW7AVZpU4D7K3/ISs/7Bu70vpAr5sF5TXgW0VqqW7n7MbUhMdifhn5WhWMNtx8OHq0PRBSUOHBdhYwVvTZlGRzrWFYAJpm/7Eie89sDj4aS335Np59P8BOtrWaUcODSFTjSuDJlj3JPCN6l7zNOeVuMTTWSVcfnyhLTFpCcy6xkGo6zSMo5B/B27fTHJDY5N27nlvYy/38OWlN6MwYnfp5m4yZIhFYnfquC8KQO3sqxpImdcyclfsI+wB8YIBAyy4kJS1mnBmGApsx48uBIKAMWzKqC4MuocVmAdOGNIIzx4EeDEDrVFK3P56GsG23pUNYxLN7bdVyPR2SBe07pJI5CyfEQDJ+/0DdffAyNPbdlE3KfbjsdROYCp0T4BOHvyKlxhngagzXezn0/hSO+8AaCU8Z5YIkeVpT7RGaW3d9Pdgw6bHmuxyfmGemsA2lXEWYG2RzX9i3IDEbaPu2pt4PdtkYm7lm8uWANprtuTUGDbNMbObB9wIyCuot45c+gQ/VaE0fUA/z68HsfFv30d10iEMbECkzInaQUw0hS4OqbdZM4yCZzUkaB844ElU3rObXLk3hZu/ZMAFWGlRpsETKgytEHTAJZhh9I//HqT/u0XpG5ZvbJqqd4BLNKyUmPFagfTIxiiu7+Em/DXH4NpE4ObJ/fRaoPLZ5MMAG5GnixSLk90W1W0aLx6ed5cc5DAPd5C75SJopvbyJW2fJ8sfHFXK6C1C1igvZ7k7Qe2Ia3SpA0lrJT8YGtvVVteDgxFk/j71NtKfJZ/OwBbDYNkBXpjX8AJ0QLZEoBsucOXJU6YRdh9D/DvsIRrGRe3V0f27+JOP9qJWiEhBLSOvlTwaJvERf7S42bj3f8WDwr+fEfRQYh81BWDXw2hXqmL9fNSexwPeflEkWGE5P89LIDGOuRenVOqvpL6nR+yzgHDsGtgHWlycmBZblfd9Vh1YPkBBaO7/+9qJkCDfjnxmcrgy1CbrNSET+6nZQFC1ZrDF7J6ieSZgSo99FhWablOPHZfpdl7i1ipZQ0ZDwwJ6EXRJNQSyGrYHjppnnb4CFa6BMTFDoBGC7gSyBrirIwFXy4P8KDZEcy/M7hquEYW0Ngq++NrJDhJE8xgsF91ccJmXk5DclJ3fDKRI41CARU/mXNyx5UC2Bq/+mPGvOLXTAmvmtlqSHk/rS144KUNGlA3tynlMIkDQi0aJE7+/BMiRh9IfRqrMrbVpQMrtHQkYwIEVmu8iZ1/5WAnpF1tl7tfNd7TiFQea9WTRQrTYDV36BDugelfs78o+v5cBq4mC38In+0htE2ZPKlhrtLy+IKTXI4DQwQ2/A2PdAGwTi3OM4H27hedtBe0fh44iflvsR/TKJWPtR/fF1CChZykOcQ5mdv7bc1YwY+8PmhagQ5P9tgAsB0AsPEdaoOGBD+2llqcfg8erh7qVYBjmbf70T8ZtEovt/Gp9wioq/6W9rJeVx8FhEd9QMIIB9kSe+P1vFdVyW7mcI7vZ68PPuXBkVTuc8WQs4cNLl7Ko6IfL/XakCSYEH3vUmr3uFRe7V7YoaSEwxNJmv+LRAdV7SRZpQ3pxKPotvca26vpnOcp1JwhB6BRcz2H+gp453PwF6y9PTC31wCNzZGVmrZLAUEmb4KGCwpdOrmjoXYS9wzKoQTEnOCxYlt/14+aMa7YBjxin/7FA3blRdXQ6WuifgcitEfTGjcgxy1I/uZskJD+3RfMxqd/0+ulN+SwCmLxk6ub9oinkJd4kMp2Q4Y/yk7lOX79v91yq+1tO7ftKE/04A+gkzTeMdekpXF0tMzV5X5v2uXLeN/bwcz6czEOc5UmFUfoExl9kRfcczVMmOs5RI7l4C1Y+3tgsT/L6HHYgyK0C5Oy78YBoInJnMAJZHzOIQInbwU2BTop6PTBFRuB7ZW/PhCwNf7ovaI1BBISpH7EYjN/lxYAm/I2PvObZuzWV4l8ng8C2uX/dtz7hDceWU87aGk9Ukb/OKDLU9du8co20J3Xz6H+/quHHdp2tPeF8HzBfL832w0X1vNWKj+ruFMOjOQV7ck/9FUaa+PzFts7ezcr8GLWbkVDotdy6OGT5CuYC/LIUD3HQZZwDEyVDIyPZ+AZeRb4sT7yRnYwsOX0I4FtU1AaYg8cCnAEkjCQN6QhLxoHBDZ5x1lw4IS6WCN/GM3foYW1J4/8idzLU3NYlvzJh43JCWoKaOnf2ft4BDQJ6gdm6AtLlU+mBdBCnqB8VJPZtiF3ZtvRTc4r8FU8qv4K7MptozuIEqgYUnLoqzTYFeVYqQ2pGd3UYM5Zw9iqozzuxtNGn0W+1kbrmUUd1Z4MrhB2nM3CB556Rr6CbRs8MCaTMRTLxBzESvd1ugnb0wle4SSuacaaVn3ME9je+SNm7FW/kXnF1viDdwtYRAevNaVvfrE58LwXmwjPc+y2pZh+8UHDwx0bn3mvPGmfaV6lb/xO34xeiXZAI294z9G3XZWgXR7olbbX4l7bkDu57WgfxxTvFffxHWm5tiDzHL7I6AT3RaCSkZ1gNZeRt56RD+P6Mrev1zLzD8bIQzanMopWME4rGJe1jPx52CoZmesZ+UK2/rcBmtx5eJtST5FUiWBGEALsSNDYZR3RUQFkOonzhKHItjAiQwALguQgJ1uXDth4+KNf4DH+5MEPy5P2r/npB8yBH/pFAbZugEZ9ER5CXMbK7OB/+og5+Fq8+PPbXm7WP/wL/aqS8k2A5trR0sZgFap0Ah0vzWeqbISYuA0Jc+Y6mMRj15Md6EMnuZdExkNXnEdhlOSbmDcaU3nU49vRRC7+LMxJcgJscRZWdNCuTw/ZLJ9m90VUGn67Nhu0vJnUk7KAMTnekyNnIfRNQySrztWc6ske55C5KQfvyLJm/Rtl5dOGljwEhRMzJ2rHAYUtaRVkufCEcirDMtAlsJxpAhtiHvffeOcPYyXVG9gIaNf81CcE1OT1M0531oirs2t+dF7uqTU+96GeYgS0K7iHpluOyuzb4AgeyNkOtolBY5vbk5/yOyr7o8rQ/qE8rDhU2DXNH/rmDdzv57dxefUNjhy3xJm3n+q+2lIp50SUnpKfF3gFfRNZVxp9FZFBVmkmms7ETKbsqzQwy3ZfNtVJI//fLptmz+VWXTVP6J+IwXKmP1s2Dox16pvNxk1XD7RKZB1ZQ1Zwzapvt/gmMlaclU/U+cdkMSeggzhyV8vE7VYpLTQKIQgtmNwpj7+sn/hl+g/KeSpx/b4fNgfueE/XrchyljdWs54+ofwt39uTY9MKDdxsj/qAwpqXdjhtXLFKu+kX8Evale3J6OqVk3josT02j0HZ/uinbW1Tnp8WCJDhcUx47Fc3mzDhV/AHqXQr70R3B2fWUJZ1whg3ly5xojvdSV9I25YHA8sqLYrDerqmozyrNGi5erWW+aRmaqbybMX6e6cRHrGUROfMV3V8ikinpiyBWOlU0IU2LeM2/6uXOqkjQMadCjrQuFU6SDgGe8cxr7APdg3giVFY6cqwtwrYjloGk09k4PEs+Akap+9mkDwBiBO7K9OYtDCoZEjVtHQoZaacm/xFB/M87n/fD/VdsamK7YhlhfZL3y8rNN8WthuV0X6GsB3C0053eccs0V788O9ewwQIB5zcqTbII7CyVobVmHv6RK2nyOBbfb31tlfKd39tfqllC9eQ36Atuu2hkxyrtDRaajGqT0b6Qp7DDhsbZ+3KsY9iFtvf6sXY5pnCFs4CXgH0ZfjwLLege618MQctQnqVKnKEaYzfC7jiHDKeFXI8TbkCwpQn9k8st7H0BKmAdxzp6SDfLTnbrWBE6PUcdpyij3vxu79dpRdPexnefG0nby2Qe19tQKccMqmTUSd2L6QcdpXnyUi0yFBvqJsrtncQ2B5UkR2LudV4BYCW4LmODNoCtVfj0KAWX8EHPESiQcrCtmnBHopl9YP7aO4+285YXi737NQtRmT/oe9gW30pVg55g7zU8voLBDeuELlqkRhvDABtBR2+mldlX355m4CJ+/KRgV9SSmYxE28LUy4gjDEYVnoBG8usPzoARAeAazGlmem7Km6y+lSM1AWMzwVcTPcN4COYzYLxAq5KX4EmQ92Bb5OS58sBtjh72ehsmg6Vj2C6nsMmjv2u28TOF2fBE+fQafyR/hYhnawZuzRSPt3OSwCQcsQtYABZpcNAEWspJwWHRwhsB179m9iKtE/FF8Zt/NAtR+OO7UtVtA+gJHYqOJHGNjDv7A/NCtvCtP6OL+TZa+kdBbS8zonwA+k+YUtbfeuXl7HtxkHWt542M2J09Bn0kRmTbDSLtPM3KcNJ5XkzN1ZpWN3Wc1dsHww9m0OOwEZwr8EX5/AYolUnC98kx1A2hXx/v1qAm8Kj3M7IcyHxKh+1AYBRw/i8B/lTSssRT4N3GvK0q4brflzUrfpjpHndjGsK1ziuvGGug8DDHWjdSKzzAmxcRLyEi7aRNoHrdlwVXCMd8Deqw/48NvJvUoEAfVfHxTbHuI7hmsbF9ucKck8NhpjQEJoU4SJN4kCl0AJ+ljPwEAXlVFaIpDte5QvlPY0rtntfbg685re2HdjCLUe1EQ21SddezQu1A6CJr8jLMgT1k+atsuJz6B5IGpzMljvpla2rSxfP4BvIdKfyLDT7A+kbMGnKt/QsIjvOY0+KZltxYPDWcS0OYqTzxRJ8cSKXvL0/WgGIBWI60gNSvyTeydblcVpViHKCj3ENEggQvGYGEe4h02mVRvbVHjLdiqZRwGuvBraZPs4aYjAuZGXuxycrNZmkA052QXbJEJCURydu6aYhYAWTv3RnBxQKAFBmJ/8gJnioXjk8ss3ApoCmW46sPwxqix+CbeXKr/7RvMRB+0OdRbqvB+p9OZQBEya+wV/ARL2M/vRZJcP/N+PezDR67LinDZjgWwhQByfNPINywNoGENuJVZqadRVvn74Gb0wf4Nuyqhg45jvVOgTMP/wx9iSKVnDFHVh2i3S8S8XLoC90Kduv5PvRsF0bPyX1Kid0mdQZk+jykWPw0z8nescTbrcpIAi78jDWgDR1KZ/GWsw4vYjDIwC27bjHpluO7YCmdmis7WZeANzZ7dsshtoytk7kHFATuIuQzwNuu3Mth1SMDoptPhwy0Iv5YU68pYgTVB6bspnPldMWQu7f8w10L61poDswMtek7FSq91NsMC7rsGR7/kaDNXEONq12EgWd/ajWqWwf05Z3s238nVpdJnBnBf4InKkFgEjixB0+VUPYwMPpm7yMQ0CgrOdxuhzF0vUTfConuhydwHb17T84VGDTFZr+Dk3rZZVsg9pHOwhM4gOmGdrKlce3kyzCiA/7OB/NFXFWD2R+/1lWhVvjE6BNk0loGR6wReYebI0ubcmyPKs0nhTt8dLOrHbY3zBmfhJJVrXd+XDfLMs7+zBGCSL8G9W7K9uRkjnYUu1T09b+7n2Uj1ox/FGDTbx2JZRKJl2NULVM7ASadjMCgAv5yEZw8ACBdEtg3pWLXHu5Y1adoksVKLAN4fUx7YBGm1gnHG9r0zxybEFoa8IHJZOLtjv7pb0u7TSgyH8JqJO9CDk9UI7mITE8AMlZfSd2vncOhx2OogPUO5Xno/Gwxpdm8sm0cudepXXZvmvVmi0nIJMClLc70NeHD3XbxttUO8bwbgPbHGyobjKsjQCeRZBqbeStZEdqrHRpyFwX+qDkelZBHul/WJjdRN1p8taJXGALfMxLmoIqF9bYiSasTqq9XPMaUxeB7Vd+wCRbADYBNDwphFuO0gbqdSsvaUNYH8sQtK1ME7RCObY1BDK2RvNczTaS9LOUK0I+D7gVxVw+qR7cQwEi/G250rly5Sg6+6ATOief0wCF6R7WZisqZ2MTriGt0sIao7sJytu4YuO3+8OHj3Y5HBKa0pIGYNRxHQFxeP2npYaOGf5dT6LeasfSzsTTIA8DjOrQc7JzFaNDhW9qsGbQcdPeEP5tV9uJ3fJ49mO07AFKudxkr3QYaEsCEOBpRwZfxkybnJZ7YGB5oENEKMYEguhCOfMCOjgVOSiw6Qot0WP7WrerX22S2NVp3Kt1CHwtdjoZ2qhyTJNHbEdMD0VRqUZyEfJ7YGjbXAQ0+8zKYUwghveVZEIvycTJiSnL4ELdAICnHT7iHkGW3yFtEgDYRawcJ6F3qa1oc3aIq7RQud0WTI+js9dD+pbT2JqVH9UHx/fz6sTcUYXMEVw1XNsZlqH8KOpbzFMJ+Nlv2H+2EuoQRh/I1Ae3Us9QZNHmGSjq31971zYHPVWwPN6brVlaGhvb4PYjBqEN4aQtwMWJ203qGpNTJ3OhsZyXAwPos8HJSt7p0CLhd3IhP8s1L/EAwOYBzf2wWuryFSOBeqkbzhIq2yB5bMZ6u5SfNrp2he13glaX09O4uu0DSq3al7FMmqXo5MCTJr8dNn887vv0MJzFVRsBCtdRgNV1FmAwwctEJSuY06CdxEUgu45t2bzqwCnNLMEehNjECRt4v2madaBTLm1iIGEbVmlhPdFdf7OMrVTWPzfw30kV8u+VJke3ujXbVCertknkeXX2jzLni9mXlnFNYs44jqueT9xyQ24RqaO46rjyhnsgQDCtIx5q385rSB5+2DsN/rk8Mo6XbaSvqy5fd3HfaIwD78pPf8M5cJ6IyB5M4D6PFYz8AJnFuATQyMvASZ9B5ZgUguUT/gAYXJHwK5iQpmnR1q6TwPbLLzPXvO79pnTjN3sVnRKbAI1MgW1qb0s9YNkEWE55Ox/J7U9dEdsjs3jd4tr2d7bEfBaTmrOuZ1TvWTrMwkZjzZTKtUwq+3zLlxWJMYt4AsU0OtoJ/GEqffUKmJklJ6vsq/i71zXTJe5X3lHMgVWtY2Fv4kTvYi1NH9dUp5gAC/o0fFTF69ir6JEnPN82rdK8fpewqzZTlb9TkvLYfwXXuCvuHsnfJD2Hv80yQbo74+AlmAipt4ZxWUVcwUX76PsYV9bAsVzDdT+uRehkfssBelah5Ahsm0Z8Chft6hVqKJxzbRI+2gJ50vsF1tUe2I5aO3E787C3CnsXUUcVF/8W47i6BdpHAJ9nOwOmOtK1IN8tWZfZ8dJ//sYKbq6tYAJpZXR5GNRCp1ALDeXkEGWOs71cyG16HKvoQgOaYKF8Ggc6x74dTx/53tfLi0JVnjF/57ZRe4dc5vITTftoW6CH9YAgoiGdtLANWtaLHwPT6zKl0uS1967VRHHxMTQPyI+qL1+egEI8sQKXD3w9Cp4m/7Sn1TaviDzTyCQw+fMHySvZDMKRdqz0svHCC3gElQO31WFtd2atO+ST53hGUYyZgNe48cH9rfAmBAfIvmQnExjTtIl9iXHsYkQ+1JFaw7WKcc/0tgfYFKMS2sSYdjHQhjquGuxgel8FtLmCBrGtE0HD6kjT76sBbaBkpFJXf/obVlxlHgS0EHTM38i5iV9BQWSVhozwI8/JnqsZyihQUEeLnFbs+EU30tRBmRZe5XEy1FXGq2Wi675OuHlUP3nkc3jk1hPCIXUpr7ND9IPm26Rp6kYIZTQvtrhyYdKPTbR0+dr7njiuxUW8fzxAUB0GaMqPxu3E1d85uHe2XauY/pUXHIUH9rYHxtT8q2np9AHTOK95ndAJTAIEmMhbJn5O7AQ6BOUlPAiQuTLlFzrKLHxQwgYt5707TXse6qYercfxqD3Jn31c1XhZT9AEZRGoW+SowxIkT91Sr2uH8jK2LbPtCelMM1CPtvtAuXxaiMXHvvKArIAuXsLzDJ+xaKISX3dTH6SBuZ9HeejQlr+tDmJnIVN4YD94ACcjbPgHb/4zDqQ5BRelM6+X0iQOgEDpHtA44wcAwnLqYLkPyDMEFF9EWaUrCAkv5MUWmxF+5lsC8kIL9Isu5XMxf4PmJSnjlKiNzMvFMicT6mFaLrx88fC9a3UnXkT7yQNpMivN4fMk7cN6zwKgprI2kaCIFdpZ9JRqVhl0qnPDWBlmrq9gLDywzzwg83TYpqs/eWQFk3hFJ3kp46ROQHKTO2OWU1hipQeKQiDQNGMBDcp3kPF1BXp8nayL8oy1vJ8OVy78lHWgKOIsC9rUzbZO9ant0Ld67X1fOarmFPH+8YC9T5Ve6NqiSG5a8zDKZ8FT93xJMo6OFaOj3o6OWvH0rIli6zGrpwq+wgMdPeC3H7W0kaYnMZGv4Ipl8ubEz9AGIApOQm8HByvhxCwE2c8mMLUAjOMPAcQDhytT0FG6tyeo29NUpoNeR7IApxnEvj0urfWI3QqAAT/erlpfL5WK+2iBT/ZV0r5ZunuT9Gn0beMCPcnKaIfvrmFzCU6GFvfSNruloBQeyOMBv/2oQoffWq9jPE7iqocrGSnnANZBjNhP/EyDwedVmeMlnUOdwOGGvOdVVsbUoXWGvJZstx6lfqeXdMlLovkhdgQ8Uj/qVvsoozyMNa0aPB8JqkdjkHCivl7Gacfrim1Hddm+imWVZrDluNOhPFZ8Sdppnxf17TsPbAI1tlCBDRO63LDWSV5Ax7mANAEqdUkw6StJYvJxNYXg9TheBTiNBUBwr4vAFvIyrW8EUF2iMPwgT1hHWBbQWYdvB9IKniIb8Ek9KG8JzCdJbb1Unizuo7V4Zn9lZJVm4p1tFI7xv/lRGW87W29RW+GB/eUBjyfdmnXpTV9fjdJoVsodIPC0IoN8BhM/gUDBRxj0I+ARuba8sIFGY1SngqYHOJUhQGpaYycndrlyBUXRHZZ7gm2DZhlrnWpDWMY68XzHuae/68lqC73I7CsPuHtpK2hUvIMN4+/LinuzO+jwoqr964GOK7WwuYff+oUqniZyJErdG4cxuXPS50UQ0pWOyBBkCCptQfgdALWADWl6QYYPBWa56KYeXAo0XiX5GTS2ObHFkpsrsdASAp6ArspRt5OVOpUOmrbLFfOt3rUNkxwtAE09so/jnV+lreKxW5P72KNF0woP7KgHwnm/b8WXXv+sCqb8acz68kitFoCCdAhAmvYABdAQGsGEW4xBUD1qTHuerEoLwUx0s8wy8FPAjnoUsJS2CSBpDwqFF2kvQ3ATG9O1UildThvp0rXverImeoqPfe8BObIfRWfQOeJtb6w8yHdrr6TZdhuLCgoP7DEPcC7PHfiUhYtPNCrlEo7+p+ZmLGX4mJ44VCQABoKCUXiPSkFIQCUAF5UXGQKNrqYINBqYBl3BTepRafgWlAAAAKhJREFUoAzowh7IqT0ii0LNS13I4whLHXC7il+vPYwf2i5vHDKr1+EJ7VptET+1PIBtyGl0ktltATf7rEr+mLv21PJq0drCA9vvgYFAbfvNKmooPDAaHrA/ti5N4YvbsS0DXAFmo/FHLazY1x4oQG1f/3mLxg3TA/YQSTKBH3VMYGl/E3THWM2NY/U/vqmelA/x5c9izMPgqe2VBy9vakdBKDywxzzw/wGGKf9BpZmPvAAAAABJRU5ErkJggg==" alt="The MagicGuru" style="height: 40px; width: auto; align-self: flex-start">
+
+<span style="align-self: flex-start; background: #e8efff; border: 1px dashed #3d5bd9; color: #1f3a9e; font-size: 12px; font-weight: 500; padding: 4px 10px; border-radius: 6px">Revenue links in the footer: Featured ads and bump-ups (OLX, dubizzle) · Dealer packages (AutoTrader) · Popular-search links for SEO: Gumtree</span>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 28px">
+
+<nav aria-label="Popular categories" style="display: flex; flex-direction: column; gap: 10px">
+<strong style="font-size: 14px">Popular categories</strong>
+
+<a href="#" style="font-size: 14px; color: #c9cdd3">Used cars</a>
+
+<a href="#" style="font-size: 14px; color: #c9cdd3">Mobile phones</a>
+
+<a href="#" style="font-size: 14px; color: #c9cdd3">Flats for rent</a>
+
+<a href="#" style="font-size: 14px; color: #c9cdd3">Jobs near you</a>
+
+<a href="#" style="font-size: 14px; color: #c9cdd3">Furniture</a>
+
+</nav>
+
+<nav aria-label="For business" style="display: flex; flex-direction: column; gap: 10px">
+<strong style="font-size: 14px">For business</strong>
+
+<a href="#" style="font-size: 14px; color: #c9cdd3">Featured ads</a>
+
+<a href="#" style="font-size: 14px; color: #c9cdd3">Bump up your ad</a>
+
+<a href="#" style="font-size: 14px; color: #c9cdd3">Dealer packages</a>
+
+<a href="#" style="font-size: 14px; color: #c9cdd3">Advertise with us</a>
+
+</nav>
+
+<nav aria-label="Help" style="display: flex; flex-direction: column; gap: 10px">
+<strong style="font-size: 14px">Help</strong>
+
+<a href="#" style="font-size: 14px; color: #c9cdd3">Help centre</a>
+
+<a href="#" style="font-size: 14px; color: #c9cdd3">Safety tips</a>
+
+<a href="#" style="font-size: 14px; color: #c9cdd3">Buyer protection</a>
+
+<a href="#" style="font-size: 14px; color: #c9cdd3">Contact us</a>
+
+</nav>
+
+<nav aria-label="Company" style="display: flex; flex-direction: column; gap: 10px">
+<strong style="font-size: 14px">Company</strong>
+
+<a href="#" style="font-size: 14px; color: #c9cdd3">About us</a>
+
+<a href="#" style="font-size: 14px; color: #c9cdd3">Careers</a>
+
+<a href="#" style="font-size: 14px; color: #c9cdd3">Press</a>
+
+<a href="#" style="font-size: 14px; color: #c9cdd3">Blog</a>
+
+</nav>
+
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 20px; border-top: 1px solid #33373d; font-size: 13px; color: #aeb3ba">
+<span>© 2026 The MagicGuru</span>
+<span style="display: flex; flex-wrap: wrap; gap: 16px"><a href="#" style="color: #aeb3ba">Terms</a><a href="#" style="color: #aeb3ba">Privacy</a><a href="#" style="color: #aeb3ba">Cookies</a><a href="#" style="color: #aeb3ba">Safety tips</a></span>
+</div>
+</div>
+</footer>
+
+</div>
+
+</body>
+</html>
