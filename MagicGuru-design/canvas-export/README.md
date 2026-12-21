@@ -28,6 +28,15 @@ If any text shows a fallback font, select it and set it to Plus Jakarta Sans.
 | `option-b-desktop.html`, `option-b-mobile.html` | **Option B**: map-led, local-first. Big type on an aerial photo of London with distance rings; search bar with What, Where and Within |
 | `option-c-desktop.html`, `option-c-mobile.html` | **Option C**: dark premium. Dark hero with an orange glow and floating product cut-outs |
 
+### `final-dark/`: the finalized landing page, dark theme
+
+| File | What it is |
+|---|---|
+| `desktop.html` | Dark theme of the finalized landing page, 1440 px |
+| `mobile.html` | Dark theme of the finalized landing page, phone, 390 px |
+
+It follows the client-approved light design: a slim header (logo, Saved, Log in, Post an ad), the two-line headline with "found nearby." in orange, 12 listings, and orange "Post an ad" buttons. The page is near-black (#111214) with dark-grey cards and tiles (#1a1b1e, #1f2024), light text (#f2efeb) and the same orange accent (#fb751a).
+
 ### `page-1/`: everything on the canvas's Page 1 (earlier rounds and saved copies)
 
 | Folder | What it is |
