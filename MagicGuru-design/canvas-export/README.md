@@ -28,6 +28,15 @@ If any text shows a fallback font, select it and set it to Plus Jakarta Sans.
 | `option-b-desktop.html`, `option-b-mobile.html` | **Option B**: map-led, local-first. Big type on an aerial photo of London with distance rings; search bar with What, Where and Within |
 | `option-c-desktop.html`, `option-c-mobile.html` | **Option C**: dark premium. Dark hero with an orange glow and floating product cut-outs |
 
+### `final-light/`: the finalized landing page (client-approved)
+
+| File | What it is |
+|---|---|
+| `desktop.html` | The finalized landing page, 1440 px |
+| `mobile.html` | The finalized landing page, phone, 390 px |
+
+This is the design to build from. It has a slim header (logo, Saved, Log in, Post an ad) and the two-line headline with "found nearby." in orange. Below the hero come 12 listings and orange "Post an ad" buttons with white text, then the services panel, the selling band, the trust points, popular searches, the FAQ and the footer.
+
 ### `final-dark/`: the finalized landing page, dark theme
 
 | File | What it is |
